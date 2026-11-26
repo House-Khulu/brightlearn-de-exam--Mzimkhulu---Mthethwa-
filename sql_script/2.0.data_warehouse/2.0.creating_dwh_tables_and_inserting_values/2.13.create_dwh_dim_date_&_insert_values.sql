@@ -5,7 +5,7 @@ GO
    CREATE DIM_DATE
    ========================================== */
 
-IF OBJECT_ID('[dbo].[dim_date]', 'U') IS NULL
+IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dim_date]', 'U') IS NULL
 BEGIN
 
     CREATE TABLE [dbo].[dim_date]

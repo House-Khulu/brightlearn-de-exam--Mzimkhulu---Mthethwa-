@@ -1,0 +1,111 @@
+------------------------------------------
+--Checking for distinct clean_dim_customer
+------------------------------------------
+
+SELECT DISTINCT
+      [customer_first_name],
+      [customer_last_name],
+      [customer_email],
+      [customer_phone],
+      [customer_city],
+      [customer_province],
+      [customer_loyalty_tier]
+  FROM [stg_brightlearn_sales].[dbo].[clean_dim_customer]
+
+/* =========================================================================
+   CREATE dwh_dim_customer Table using the IF NOT EXISTS clause (SAFE RERUN)
+   Database : dwh_brightlearn_sales
+   Schema   : dbo
+   ========================================================================= */
+IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_customer]','U') IS NULL
+BEGIN
+
+     CREATE TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_customer] (
+
+        [customer_key] INT IDENTITY(1,1) NOT NULL,
+        [city_key] INT,
+	    [province_key] INT,
+        [loyalty_tier_key] INT, 
+        [email_key] INT,
+        [customer_first_name] VARCHAR(250),
+        [customer_last_name] VARCHAR(250),
+        [customer_phone] VARCHAR(50),
+        [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
+
+        CONSTRAINT [pk_dim_customer]
+             PRIMARY KEY (customer_key),
+        
+        CONSTRAINT [uc_customer]
+            UNIQUE (customer_key)
+
+    
+)
+END;
+
+
+/* ================================================================================================
+   INSERT INTO dwh_dim_customer (SAFE RERUN)
+   1.SELECT DISTINCT Clause to return only unique values
+   2.WHERE NOT EXISTS clause to avoid data duplication
+   =================================================================== */   
+        
+
+INSERT INTO [dwh_brightlearn_sales].[dbo].[dwh_dim_customer]
+(
+    [email_key],
+    [loyalty_tier_key],
+    [city_key],
+    [province_key],
+    [customer_first_name],
+    [customer_last_name],
+    [customer_phone]
+)
+
+SELECT DISTINCT
+    e.[email_key],
+    l.[loyalty_tier_key],
+    c.[city_key],
+    p.[province_key],
+    s.[customer_first_name],
+    s.[customer_last_name],
+    COALESCE(FORMAT(TRY_CONVERT(bigint, s.[customer_phone]), '0## ### ####'),'UNKNOWN') AS customer_phone
+
+FROM [stg_brightlearn_sales].[dbo].[clean_dim_customer] AS s
+
+
+
+INNER JOIN [dwh_brightlearn_sales].[dbo].[dwh_dim_email] AS e
+    ON s.[customer_email] = e.[customer_email] 
+
+
+INNER JOIN [dwh_brightlearn_sales].[dbo].[dwh_dim_loyalty_tier] AS l
+    ON s.[customer_loyalty_tier] = l.[customer_loyalty_tier]
+
+
+INNER JOIN [dwh_brightlearn_sales].[dbo].[dwh_dim_city] AS c
+    ON s.[customer_city] = c.[customer_city]
+
+
+INNER JOIN [dwh_brightlearn_sales].[dbo].[dwh_dim_province] AS p
+    ON s.[customer_province] = p.[customer_province]
+
+
+WHERE NOT EXISTS
+(
+    SELECT 1
+    FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_customer] dwh
+    WHERE dwh.[customer_first_name] = s.[customer_first_name]
+    AND dwh.[customer_last_name] = s.[customer_last_name]
+    AND dwh.[customer_phone] = COALESCE(FORMAT(TRY_CONVERT(bigint, s.[customer_phone]), '0## ### ####'),'UNKNOWN') 
+);
+
+
+-----------------------
+--View dwh_dim_customer
+-----------------------
+
+SELECT * FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_customer];
+
+
+
+

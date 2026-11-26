@@ -10,15 +10,21 @@
    Schema   : dbo
    ========================================================================= */
 
-IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_cashier ]', 'U') IS NULL
+IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_cashier ]','U') IS NULL
 BEGIN
 
     CREATE TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_cashier] (
 
-        [cashier_key] INT IDENTITY (1,1) PRIMARY KEY NOT NULL,
-        [cashier_name] [nvarchar](50) NOT NULL,
-        [created_date] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
-        [modified_date] DATETIME2(0) NOT NULL DEFAULT GETDATE()
+        [cashier_key] INT IDENTITY (1,1) NOT NULL,
+        [cashier_name] VARCHAR(250) NOT NULL,
+        [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
+
+        
+        CONSTRAINT [pk_cashier] 
+            PRIMARY KEY (cashier_key),
+        
+        CONSTRAINT [uc_cashier]
+            UNIQUE (cashier_key)
     );
 
 END;

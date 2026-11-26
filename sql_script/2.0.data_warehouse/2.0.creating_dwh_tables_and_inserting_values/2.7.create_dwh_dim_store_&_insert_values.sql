@@ -15,21 +15,26 @@
    Schema   : dbo
    ========================================================================= */
 
-IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_store]', 'U') IS NULL
+IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_store]','U') IS NULL
 BEGIN
 
     CREATE TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_store] (
 
-        [store_key] INT IDENTITY(1,1) PRIMARY KEY NOT NULL,
-        [store_name] [nvarchar](50) NOT NULL,
-	    [store_city] [nvarchar](50) NOT NULL,
-	    [store_province] [nvarchar](50) NOT NULL,
-	    [store_region] [nvarchar](50) NOT NULL,
-	    [store_manager] [nvarchar](50) NOT NULL,
-        [created_date] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
-        [modified_date] DATETIME2(0) NOT NULL DEFAULT GETDATE()
-    );
+        [store_key] INT IDENTITY(1,1) NOT NULL,
+        [store_name] VARCHAR(250) NOT NULL,
+	    [store_city] VARCHAR(250) NOT NULL,
+	    [store_province] VARCHAR(250) NOT NULL,
+	    [store_region] VARCHAR(250) NOT NULL,
+	    [store_manager] VARCHAR(250) NOT NULL,
+        [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
 
+        CONSTRAINT [pk_store] 
+            PRIMARY KEY (store_key),
+        
+        CONSTRAINT [uc_store]
+            UNIQUE (store_key)
+     
+    );
 END;
 
 /* ===================================================================

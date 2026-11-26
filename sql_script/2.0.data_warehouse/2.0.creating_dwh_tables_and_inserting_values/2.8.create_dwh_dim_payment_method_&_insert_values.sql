@@ -15,10 +15,15 @@ BEGIN
 
     CREATE TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_payment_method] (
         
-        [payment_method_key] INT IDENTITY(1,1) PRIMARY KEY NOT NULL,
-        [payment_method] [nvarchar](50) NOT NULL,
-        [created_date] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
-        [modified_date] DATETIME2(0) NOT NULL DEFAULT GETDATE()
+        [payment_method_key] INT IDENTITY(1,1) NOT NULL,
+        [payment_method] VARCHAR(50) NOT NULL,
+        [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
+
+        CONSTRAINT [pk_payment_method] 
+            PRIMARY KEY (payment_method_key),
+        
+        CONSTRAINT [uc_payment_method]
+            UNIQUE (payment_method_key)
     );
 
 END;

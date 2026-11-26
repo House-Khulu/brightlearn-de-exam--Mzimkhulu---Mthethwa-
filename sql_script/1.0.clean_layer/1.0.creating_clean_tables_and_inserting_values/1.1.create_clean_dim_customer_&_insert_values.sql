@@ -10,7 +10,6 @@ SELECT DISTINCT
       [customer_province],
       [customer_loyalty_tier]
   FROM [stg_brightlearn_sales].[dbo].[stg_dim_customer];
- 
 
 /* =========================================================================
    CREATE clean_dim_customer Table using the IF NOT EXISTS clause (SAFE RERUN)
@@ -19,7 +18,6 @@ SELECT DISTINCT
    ========================================================================= */
 IF OBJECT_ID('[stg_brightlearn_sales].[dbo].[clean_dim_customer]', 'U') IS NULL
 BEGIN
-
      CREATE TABLE [stg_brightlearn_sales].[dbo].[clean_dim_customer] (
         
       [customer_first_name] [nvarchar](50),
@@ -27,7 +25,7 @@ BEGIN
       [customer_email] [nvarchar](50),
       [customer_phone] [nvarchar](50),
       [customer_city] [nvarchar](50),
-	[customer_province] [nvarchar](50),
+	  [customer_province] [nvarchar](50),
       [customer_loyalty_tier] [nvarchar](50),
       [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
 
@@ -52,7 +50,7 @@ SELECT DISTINCT
 
       COALESCE(TRIM(UPPER(customer_last_name)),'UNKNOWN') AS customer_last_name,
 
-      COALESCE(TRIM(UPPER(customer_email)),'UNKNOWN') AS customer_email,
+      COALESCE(TRIM(LOWER(customer_email)),'unknown') AS customer_email,
 
       COALESCE(CONVERT(nvarchar(50), customer_phone),'UNKNOWN') AS customer_phone, 
 
