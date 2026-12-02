@@ -30,6 +30,8 @@ BEGIN
         [customer_first_name] VARCHAR(250),
         [customer_last_name] VARCHAR(250),
         [customer_phone] VARCHAR(50),
+        [customer_since] DATE,
+        [customer_since_status] VARCHAR (50),
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
 
         CONSTRAINT [pk_dim_customer]
@@ -68,10 +70,20 @@ SELECT DISTINCT
     p.[province_key],
     s.[customer_first_name],
     s.[customer_last_name],
-    COALESCE(FORMAT(TRY_CONVERT(bigint, s.[customer_phone]), '0## ### ####'),'UNKNOWN') AS customer_phone
+
+    COALESCE(FORMAT(TRY_CONVERT(BIGINT, s.[customer_phone]), '0## ### ####'),'UNKNOWN') AS customer_phone, 
+
+    CASE
+        WHEN s.customer_since = '9999-12-31' THEN -1
+        ELSE d.date_key
+    END AS customer_since_date_key,
+
+    s.[customer_since_status]
 
 FROM [stg_brightlearn_sales].[dbo].[clean_dim_customer] AS s
 
+LEFT JOIN [dwh_brightlearn_sales].[dbo].[dim_date] AS d
+    ON s.customer_since = d.full_date
 
 
 INNER JOIN [dwh_brightlearn_sales].[dbo].[dwh_dim_email] AS e

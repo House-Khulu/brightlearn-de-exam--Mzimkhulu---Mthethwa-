@@ -9,6 +9,7 @@ SELECT DISTINCT
       [customer_city],
       [customer_province],
       [customer_loyalty_tier]
+      [customer_since]
   FROM [stg_brightlearn_sales].[dbo].[stg_dim_customer];
 
 /* =========================================================================
@@ -19,14 +20,16 @@ SELECT DISTINCT
 IF OBJECT_ID('[stg_brightlearn_sales].[dbo].[clean_dim_customer]', 'U') IS NULL
 BEGIN
      CREATE TABLE [stg_brightlearn_sales].[dbo].[clean_dim_customer] (
-        
-      [customer_first_name] [nvarchar](50),
-      [customer_last_name] [nvarchar](50),
-      [customer_email] [nvarchar](50),
+    
+      [customer_first_name] VARCHAR (250),
+      [customer_last_name] VARCHAR (250),
+      [customer_email] VARCHAR (250),
       [customer_phone] [nvarchar](50),
-      [customer_city] [nvarchar](50),
-	  [customer_province] [nvarchar](50),
-      [customer_loyalty_tier] [nvarchar](50),
+      [customer_city] VARCHAR (250),
+	[customer_province] VARCHAR (250),
+      [customer_loyalty_tier] VARCHAR (50),
+      [customer_since] DATE,
+      [customer_since_status] VARCHAR (50), 
       [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
 
 )
@@ -39,6 +42,7 @@ END;
    3.TRIM fucntion to remove unwanted spaces
    4.UPPER fucntion to Capitalize all the characters
    5.CONVERT fucntion to accomodate the "UNKNOWN" value while using COALESCE from the customer_phone
+   6.TRY_CONVERT function on date column
    6.WHERE NOT EXISTS clause to avoid data duplication
    =================================================================== */
 
@@ -58,7 +62,19 @@ SELECT DISTINCT
     
       COALESCE(TRIM(UPPER(customer_province)),'UNKNOWN') AS customer_province, 
     
-      COALESCE(TRIM(UPPER(customer_loyalty_tier)),'UNKNOWN') AS customer_loyalty_tier 
+      COALESCE(TRIM(UPPER(customer_loyalty_tier)),'UNKNOWN') AS customer_loyalty_tier,
+      
+      COALESCE(
+        TRY_CONVERT(DATE, customer_since, 103),
+        TRY_CONVERT(DATE, customer_since, 106),
+        TRY_CONVERT(DATE, customer_since, 23),
+        TRY_CONVERT(DATE, '9999-12-31')
+        ) AS customer_since,
+
+     CASE
+        WHEN customer_since IS NULL THEN 'MISSING'
+        ELSE 'VALID'
+    END AS customer_since_status
 
 FROM [stg_brightlearn_sales].[dbo].[stg_dim_customer] 
                 
@@ -73,8 +89,11 @@ INSERT INTO [stg_brightlearn_sales].[dbo].[clean_dim_customer]
       [customer_phone],
       [customer_city],
       [customer_province],
-      [customer_loyalty_tier]
-)
+      [customer_loyalty_tier],
+      [customer_since],
+      [customer_since_status]
+      
+) 
 
 -- From the CTE query
 SELECT * FROM customer_cte cc
@@ -91,6 +110,8 @@ SELECT * FROM customer_cte cc
       AND c.[customer_city] = cc.[customer_city]
       AND c.[customer_province] = cc.[customer_province]
       AND c.[customer_loyalty_tier] = cc.[customer_loyalty_tier]
+      AND c.[customer_since] = cc.[customer_since]
+      AND c.[customer_since_status] = cc.[customer_since_status]
 );
 
 --------------------------

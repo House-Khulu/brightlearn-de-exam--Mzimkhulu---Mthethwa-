@@ -8,7 +8,8 @@ SELECT DISTINCT
          [customer_phone],
          [customer_city],
          [customer_province],
-         [customer_loyalty_tier]
+         [customer_loyalty_tier],
+         [customer_since]
   FROM [stg_brightlearn_sales].[dbo].[brightLearn_raw_data];
  
 
@@ -30,6 +31,7 @@ BEGIN
         [customer_city] [nvarchar](50) NULL,
 	    [customer_province] [nvarchar](50) NULL,
         [customer_loyalty_tier] [nvarchar](50) NULL,
+        [customer_since] [datetime2](7) NULL,
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
     );
 
@@ -40,6 +42,7 @@ END;
    1.Used the SELECT DISTINCT Clause to return only unique values
    2.Then used the WHERE NOT EXISTS clause to avoid data duplication
    =================================================================== */
+TRUNCATE TABLE [stg_brightlearn_sales].[dbo].[stg_dim_customer]
 INSERT INTO [stg_brightlearn_sales].[dbo].[stg_dim_customer]
 (
         [customer_first_name],
@@ -48,7 +51,8 @@ INSERT INTO [stg_brightlearn_sales].[dbo].[stg_dim_customer]
         [customer_phone],
         [customer_city],
         [customer_province],
-        [customer_loyalty_tier]
+        [customer_loyalty_tier],
+        [customer_since]
 )
 
 SELECT DISTINCT
@@ -58,7 +62,8 @@ SELECT DISTINCT
         r.[customer_phone],
         r.[customer_city],
         r.[customer_province],
-        r.[customer_loyalty_tier]
+        r.[customer_loyalty_tier],
+        r.[customer_since]
 FROM [stg_brightlearn_sales].[dbo].[brightlearn_raw_data] r
 WHERE NOT EXISTS
 (
@@ -71,6 +76,7 @@ WHERE NOT EXISTS
       AND c.[customer_city] = r.[customer_city]
       AND c.[customer_province] = r.[customer_province]
       AND c.[customer_loyalty_tier] = r.[customer_loyalty_tier]
+      AND c.[customer_since] = r.[customer_since]
 );
 GO
 
@@ -79,6 +85,8 @@ GO
 -----------------------
 
 SELECT * FROM [stg_brightlearn_sales].[dbo].[stg_dim_customer];
+
+
 
 
 

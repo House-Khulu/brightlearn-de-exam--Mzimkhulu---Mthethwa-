@@ -78,7 +78,7 @@ WHERE NOT EXISTS
       AND p.[supplier] = pc.[supplier]
       
 );
-GO
+
 
 -----------------------
 --View clean_dim_product

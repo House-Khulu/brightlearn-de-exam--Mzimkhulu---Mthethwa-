@@ -93,9 +93,6 @@ SELECT [transaction_date]
 
   /*====================================================================================
   Insight: 5 000 rows
-  Anomalies: The customer_since dates does not correspond with the transaction_date
-  and the difference in time is way too much. The customer_since range date is way older 
-  than the transactional dates on the dataset.
   Date Range: From 01-09-2018 to 15-10-2023
   ======================================================================================*/
 
