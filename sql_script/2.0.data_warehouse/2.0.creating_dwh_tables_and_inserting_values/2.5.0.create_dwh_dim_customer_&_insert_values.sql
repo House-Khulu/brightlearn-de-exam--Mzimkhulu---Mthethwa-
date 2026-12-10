@@ -30,11 +30,8 @@ BEGIN
         [customer_first_name] VARCHAR(250),
         [customer_last_name] VARCHAR(250),
         [customer_phone] VARCHAR(50),
-<<<<<<< HEAD
         [customer_since] DATE,
-=======
         [customer_since_date_key] INT,
->>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
         [customer_since_status] VARCHAR (50),
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
 
@@ -43,7 +40,6 @@ BEGIN
         
         CONSTRAINT [uc_customer]
             UNIQUE (customer_phone)
-
     
 )
 END;
@@ -66,12 +62,13 @@ WITH customer_cte AS (
     s.[customer_first_name],
     s.[customer_last_name],
 
-<<<<<<< HEAD
     COALESCE(FORMAT(TRY_CONVERT(BIGINT, s.[customer_phone]), '0## ### ####'),'UNKNOWN') AS customer_phone, 
 
     CASE
         WHEN s.customer_since = '9999-12-31' THEN -1
-=======
+        ELSE customer_since
+        END AS customer_since,
+
 
     CASE
         WHEN [customer_phone] = 'UNKNOWN' THEN 'UNKNOWN'
@@ -80,7 +77,6 @@ WITH customer_cte AS (
 
     CASE
         WHEN s.[customer_since] = '9999-12-31' THEN -1
->>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
         ELSE d.date_key
     END AS customer_since_date_key,
 

@@ -24,7 +24,7 @@ BEGIN
         [store_city] VARCHAR (100) ,
         [store_province] VARCHAR (100),
         [store_region] VARCHAR (100),
-        [store_manager] VARCHAR (100) ,
+        [store_manager] VARCHAR (100),
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
     );
 

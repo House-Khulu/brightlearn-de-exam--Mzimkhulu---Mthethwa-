@@ -2,16 +2,6 @@
 --Checking for distinct customer
 --------------------------------
 SELECT DISTINCT
-<<<<<<< HEAD
-         [customer_first_name],
-         [customer_last_name],
-         [customer_email],
-         [customer_phone],
-         [customer_city],
-         [customer_province],
-         [customer_loyalty_tier],
-         [customer_since]
-=======
         [customer_first_name],
         [customer_last_name],
         [customer_email],
@@ -20,7 +10,6 @@ SELECT DISTINCT
         [customer_province],
         [customer_loyalty_tier],
         [customer_since]
->>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
   FROM [stg_brightlearn_sales].[dbo].[brightLearn_raw_data];
  
 
@@ -53,11 +42,7 @@ END;
    1.Used the SELECT DISTINCT Clause to return only unique values
    2.Then used the WHERE NOT EXISTS clause to avoid data duplication
    =================================================================== */
-<<<<<<< HEAD
-TRUNCATE TABLE [stg_brightlearn_sales].[dbo].[stg_dim_customer]
-INSERT INTO [stg_brightlearn_sales].[dbo].[stg_dim_customer]
-(
-=======
+
 ------------------------------------------------------------------
 -- CTE 1: Records WHERE customer_email IS NOT NULL
 ------------------------------------------------------------------
@@ -65,7 +50,7 @@ INSERT INTO [stg_brightlearn_sales].[dbo].[stg_dim_customer]
 WITH cte_none_nulls AS (
 
     SELECT DISTINCT
->>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
+
         [customer_first_name],
         [customer_last_name],
         [customer_email],
@@ -74,35 +59,8 @@ WITH cte_none_nulls AS (
         [customer_province],
         [customer_loyalty_tier],
         [customer_since]
-<<<<<<< HEAD
-)
-
-SELECT DISTINCT
-        r.[customer_first_name],
-        r.[customer_last_name],
-        r.[customer_email], 
-        r.[customer_phone],
-        r.[customer_city],
-        r.[customer_province],
-        r.[customer_loyalty_tier],
-        r.[customer_since]
-FROM [stg_brightlearn_sales].[dbo].[brightlearn_raw_data] r
-WHERE NOT EXISTS
-(
-    SELECT 1
-    FROM [stg_brightlearn_sales].[dbo].[stg_dim_customer] c
-    WHERE c.[customer_first_name] = r.[customer_first_name]
-      AND c.[customer_last_name] = r.[customer_last_name]
-      AND c.[customer_email] = r.[customer_email]
-      AND c.[customer_phone] = r.[customer_phone]
-      AND c.[customer_city] = r.[customer_city]
-      AND c.[customer_province] = r.[customer_province]
-      AND c.[customer_loyalty_tier] = r.[customer_loyalty_tier]
-      AND c.[customer_since] = r.[customer_since]
-=======
 
     FROM [stg_brightlearn_sales].[dbo].[brightlearn_raw_data]
-
     WHERE [customer_email] IS NOT NULL
       AND [customer_phone] = [customer_phone]
 ),
@@ -236,9 +194,7 @@ WHERE NOT EXISTS
 
     AND (tgt.[customer_since] = src.[customer_since]
          OR (tgt.[customer_since] IS NULL AND src.[customer_since] IS NULL))
->>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
 );
-
 -----------------------
 --View stg_dim_customer
 -----------------------
@@ -250,4 +206,4 @@ SELECT * FROM [stg_brightlearn_sales].[dbo].[stg_dim_customer];
 
 
 
-         
+          
