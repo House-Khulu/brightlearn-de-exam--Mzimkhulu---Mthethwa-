@@ -19,7 +19,6 @@ BEGIN
     CREATE TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_email] (
 
         [email_key] INT IDENTITY(1,1) NOT NULL,
-        [customer_key] INT,
         [customer_email] VARCHAR (250) NOT NULL,
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
 
@@ -27,7 +26,7 @@ BEGIN
             PRIMARY KEY (email_key),
         
         CONSTRAINT [uc_email]
-            UNIQUE (email_key)
+           UNIQUE (customer_email)
 
     )
 END;
@@ -39,26 +38,28 @@ END;
    =================================================================== */
 INSERT INTO [dwh_brightlearn_sales].[dbo].[dwh_dim_email]
 (
-    customer_email
+   
+    [customer_email]
 )
 
 SELECT DISTINCT
     [customer_email]
 
-FROM [stg_brightlearn_sales].[dbo].[clean_dim_customer] c
+FROM [stg_brightlearn_sales].[dbo].[clean_dim_customer] AS c
+
 
 WHERE NOT EXISTS
 (
     SELECT 1
-    FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_email] dwh
-    WHERE c.[customer_email] = dwh.[customer_email]
+    FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_email] AS dwh
+    WHERE dwh.customer_email = c.customer_email
 );
-
 
 -----------------------
 --View dwh_dim_email
 -----------------------
 
 SELECT * FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_email];
+
 
 

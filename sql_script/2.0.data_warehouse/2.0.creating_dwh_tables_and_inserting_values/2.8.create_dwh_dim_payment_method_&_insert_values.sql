@@ -23,7 +23,7 @@ BEGIN
             PRIMARY KEY (payment_method_key),
         
         CONSTRAINT [uc_payment_method]
-            UNIQUE (payment_method_key)
+            UNIQUE (payment_method)
     );
 
 END;

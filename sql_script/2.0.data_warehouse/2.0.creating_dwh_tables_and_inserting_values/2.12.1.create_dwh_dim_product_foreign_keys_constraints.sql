@@ -23,13 +23,11 @@ BEGIN
         FOREIGN KEY (category_key)
         REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_category] (category_key);
 END;
+GO
 
 ---------------------------------------------------------------------------------
 --Rerunnable ALTER TABLE dwh_dim_product – Add sub_category_key as a foreign key
 ---------------------------------------------------------------------------------
-USE [dwh_brightlearn_sales];
-GO
-
 IF NOT EXISTS (
     SELECT 1
     FROM sys.foreign_keys
@@ -43,13 +41,10 @@ BEGIN
         FOREIGN KEY (sub_category_key)
         REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_sub_category] (sub_category_key);
 END;
-
+GO
 ---------------------------------------------------------------------------------
 --Rerunnable ALTER TABLE dwh_dim_product – Add supplier_key as a foreign key
 ---------------------------------------------------------------------------------
-USE [dwh_brightlearn_sales];
-GO
-
 IF NOT EXISTS (
     SELECT 1
     FROM sys.foreign_keys
@@ -63,4 +58,4 @@ BEGIN
         FOREIGN KEY ([supplier_key])
         REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_supplier] ([supplier_key]);
 END;
-
+GO

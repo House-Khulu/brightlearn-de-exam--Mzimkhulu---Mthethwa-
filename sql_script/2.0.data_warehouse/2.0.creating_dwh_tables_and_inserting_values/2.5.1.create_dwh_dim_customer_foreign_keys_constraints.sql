@@ -23,13 +23,10 @@ BEGIN
         FOREIGN KEY (email_key)
         REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_email] (email_key);
 END;
-
+GO
 ---------------------------------------------------------------------------------
 --Rerunnable ALTER TABLE dwh_dim_customer – Add loyalty_tier_key as a foreign key
 ---------------------------------------------------------------------------------
-USE [dwh_brightlearn_sales];
-GO
-
 IF NOT EXISTS (
     SELECT 1
     FROM sys.foreign_keys
@@ -43,13 +40,11 @@ BEGIN
         FOREIGN KEY (loyalty_tier_key)
         REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_loyalty_tier] (loyalty_tier_key);
 END;
+GO
 
 ---------------------------------------------------------------------------------
 --Rerunnable ALTER TABLE dwh_dim_customer – Add province_key as a foreign key
 ---------------------------------------------------------------------------------
-USE [dwh_brightlearn_sales];
-GO
-
 IF NOT EXISTS (
     SELECT 1
     FROM sys.foreign_keys
@@ -63,7 +58,7 @@ BEGIN
         FOREIGN KEY ([province_key])
         REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_province] ([province_key]);
 END;
-
+GO
 ---------------------------------------------------------------------------------
 --Rerunnable ALTER TABLE dwh_dim_customer – Add city_key as a foreign key
 ---------------------------------------------------------------------------------
@@ -83,3 +78,22 @@ BEGIN
         FOREIGN KEY ([city_key])
         REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_city] ([city_key]);
 END;
+GO
+
+----------------------------------------------------------------------------------------
+--Rerunnable ALTER TABLE dwh_dim_customer – Add customer_since_date_key as a foreign key
+----------------------------------------------------------------------------------------
+IF NOT EXISTS (
+    SELECT 1
+    FROM sys.foreign_keys
+    WHERE name = 'fk_customer_since_date'
+      AND parent_object_id = OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_customer]')
+)
+BEGIN
+    ALTER TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_customer]
+    ADD 
+        CONSTRAINT [fk_customer_since_date]
+        FOREIGN KEY ([customer_since_date_key])
+        REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_date] ([date_key]);
+END;
+GO

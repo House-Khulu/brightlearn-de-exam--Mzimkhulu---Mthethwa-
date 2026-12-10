@@ -31,9 +31,6 @@ BEGIN
         CONSTRAINT [pk_store] 
             PRIMARY KEY (store_key),
         
-        CONSTRAINT [uc_store]
-            UNIQUE (store_key)
-     
     );
 END;
 

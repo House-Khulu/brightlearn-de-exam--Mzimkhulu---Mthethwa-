@@ -23,10 +23,7 @@ BEGIN
         CONSTRAINT [pk_cashier] 
             PRIMARY KEY (cashier_key),
         
-        CONSTRAINT [uc_cashier]
-            UNIQUE (cashier_key)
     );
-
 END;
 
 /* ===================================================================

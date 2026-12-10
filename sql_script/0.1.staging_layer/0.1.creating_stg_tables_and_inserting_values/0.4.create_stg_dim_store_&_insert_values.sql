@@ -39,28 +39,27 @@ END;
 INSERT INTO [stg_brightlearn_sales].[dbo].[stg_dim_store]
 (
 
-           [store_name]
-          ,[store_city]
-          ,[store_province]
-          ,[store_region]
-          ,[store_manager]
+        [store_name],
+        [store_city],
+        [store_province],
+        [store_region],
+        [store_manager]
 )
 
 
 SELECT DISTINCT
-           r.[store_name],
-           r.[store_city],
-           r.[store_province],
-           r.[store_region],
-           r.[store_manager]
+        r.[store_name],
+        r.[store_city],
+        r.[store_province],
+        r.[store_region],
+        r.[store_manager]
 
 FROM [stg_brightlearn_sales].[dbo].[brightlearn_raw_data] r
 WHERE NOT EXISTS
 (
     SELECT 1
     FROM [stg_brightlearn_sales].[dbo].[stg_dim_store] s
-    WHERE 
-          s.[store_name] = r.[store_name]
+    WHERE s.[store_name] = r.[store_name]
       AND s.[store_city] = r.[store_city]
       AND s.[store_province] = r.[store_province]
       AND s.[store_region] = r.[store_region]

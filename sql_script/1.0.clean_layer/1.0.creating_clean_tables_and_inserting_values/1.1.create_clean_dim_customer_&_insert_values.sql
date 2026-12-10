@@ -8,7 +8,11 @@ SELECT DISTINCT
       [customer_phone],
       [customer_city],
       [customer_province],
+<<<<<<< HEAD
       [customer_loyalty_tier]
+=======
+      [customer_loyalty_tier],
+>>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
       [customer_since]
   FROM [stg_brightlearn_sales].[dbo].[stg_dim_customer];
 
@@ -24,7 +28,11 @@ BEGIN
       [customer_first_name] VARCHAR (250),
       [customer_last_name] VARCHAR (250),
       [customer_email] VARCHAR (250),
+<<<<<<< HEAD
       [customer_phone] [nvarchar](50),
+=======
+      [customer_phone] VARCHAR (50),
+>>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
       [customer_city] VARCHAR (250),
 	[customer_province] VARCHAR (250),
       [customer_loyalty_tier] VARCHAR (50),
@@ -58,16 +66,20 @@ SELECT DISTINCT
 
       COALESCE(CONVERT(nvarchar(50), customer_phone),'UNKNOWN') AS customer_phone, 
 
-      COALESCE(TRIM(UPPER(customer_city)),'UNKNOWN') AS customer_city, 
+      COALESCE(TRIM(UPPER(customer_city)),'UNKNOWN') AS customer_city,                                       
     
       COALESCE(TRIM(UPPER(customer_province)),'UNKNOWN') AS customer_province, 
     
       COALESCE(TRIM(UPPER(customer_loyalty_tier)),'UNKNOWN') AS customer_loyalty_tier,
       
       COALESCE(
+<<<<<<< HEAD
         TRY_CONVERT(DATE, customer_since, 103),
         TRY_CONVERT(DATE, customer_since, 106),
         TRY_CONVERT(DATE, customer_since, 23),
+=======
+        TRY_CONVERT(DATE, customer_since),
+>>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
         TRY_CONVERT(DATE, '9999-12-31')
         ) AS customer_since,
 
@@ -92,8 +104,13 @@ INSERT INTO [stg_brightlearn_sales].[dbo].[clean_dim_customer]
       [customer_loyalty_tier],
       [customer_since],
       [customer_since_status]
+<<<<<<< HEAD
       
 ) 
+=======
+     
+)
+>>>>>>> 6a40acf (1. I altered stg_dim_customer sql script and introduced FOUR CTEs to get rid of NULL values that were duplicating data and causing further duplication when loading the FACT table.)
 
 -- From the CTE query
 SELECT * FROM customer_cte cc

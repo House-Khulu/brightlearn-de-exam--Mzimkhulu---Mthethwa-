@@ -23,7 +23,7 @@ BEGIN
             PRIMARY KEY (supplier_key),
         
         CONSTRAINT [uc_supplier]
-            UNIQUE (supplier_key)
+            UNIQUE (supplier)
     );
 END;
 

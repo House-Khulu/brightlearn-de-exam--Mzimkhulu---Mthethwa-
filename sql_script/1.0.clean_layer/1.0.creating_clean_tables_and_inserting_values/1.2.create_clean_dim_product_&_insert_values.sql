@@ -20,11 +20,11 @@ BEGIN
 
     CREATE TABLE [stg_brightlearn_sales].[dbo].[clean_dim_product] (
 
-        [product_name] [nvarchar](50),
-        [category] [nvarchar](50),
-	    [sub_category] [nvarchar](50),
-	    [sku] [nvarchar](50),
-        [supplier] [nvarchar](50),
+        [product_name] VARCHAR (250),
+        [category] VARCHAR (250),
+	    [sub_category] VARCHAR (250),
+	    [sku] VARCHAR (250),
+        [supplier] VARCHAR (250),
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
     );
 

@@ -23,7 +23,7 @@ BEGIN
             PRIMARY KEY (sub_category_key),
         
         CONSTRAINT [uc_sub_category]
-            UNIQUE (sub_category_key)
+            UNIQUE (sub_category)
     );
 END;
 

@@ -19,11 +19,11 @@ IF OBJECT_ID('[stg_brightlearn_sales].[dbo].[clean_dim_store]', 'U') IS NULL
 BEGIN
     CREATE TABLE [stg_brightlearn_sales].[dbo].[clean_dim_store] (
 
-        [store_name] [nvarchar](50),
-	    [store_city] [nvarchar](50),
-	    [store_province] [nvarchar](50),
-	    [store_region] [nvarchar](50),
-	    [store_manager] [nvarchar](50),
+        [store_name] VARCHAR(250),
+	    [store_city] VARCHAR(250),
+	    [store_province] VARCHAR(250),
+	    [store_region] VARCHAR(250),
+	    [store_manager] VARCHAR(250),
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
     );
 

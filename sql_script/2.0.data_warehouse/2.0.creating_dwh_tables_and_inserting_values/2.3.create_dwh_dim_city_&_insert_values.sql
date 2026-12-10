@@ -15,7 +15,7 @@ IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_city]','U') IS NULL
 BEGIN
 
      CREATE TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_city] (
-        
+       
         [city_key] INT IDENTITY(1,1) NOT NULL,
         [customer_city] VARCHAR (50) NOT NULL,
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE()
@@ -24,7 +24,7 @@ BEGIN
             PRIMARY KEY (city_key),
 
         CONSTRAINT uc_dim_city
-            UNIQUE (city_key, customer_city)
+            UNIQUE (customer_city)
 )
 END;
 

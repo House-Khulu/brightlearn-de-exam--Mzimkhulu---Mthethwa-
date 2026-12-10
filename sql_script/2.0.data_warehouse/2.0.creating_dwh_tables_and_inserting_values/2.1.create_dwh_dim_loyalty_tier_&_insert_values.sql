@@ -24,7 +24,7 @@ BEGIN
             PRIMARY KEY (loyalty_tier_key),
 
         CONSTRAINT uc_dim_loyalty_tier
-            UNIQUE (loyalty_tier_key, customer_loyalty_tier)
+            UNIQUE (customer_loyalty_tier)
 )
 END;
 

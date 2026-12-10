@@ -5,10 +5,10 @@ GO
    CREATE DIM_DATE
    ========================================== */
 
-IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dim_date]', 'U') IS NULL
+IF OBJECT_ID('[dwh_brightlearn_sales].[dbo].[dwh_dim_date]', 'U') IS NULL
 BEGIN
 
-    CREATE TABLE [dbo].[dim_date]
+    CREATE TABLE [dwh_brightlearn_sales].[dbo].[dwh_dim_date]
     (
         date_key        INT PRIMARY KEY,     -- YYYYMMDD
         full_date       DATE,
@@ -40,7 +40,7 @@ WITH date_cte AS
     WHERE d < '2028-12-31'
 )
 
-INSERT INTO [dwh_brightlearn_sales].[dbo].[dim_date]
+INSERT INTO [dwh_brightlearn_sales].[dbo].[dwh_dim_date]
 (
     date_key,
     full_date,
@@ -72,7 +72,7 @@ FROM date_cte AS c
 WHERE NOT EXISTS
 (
     SELECT 1
-    FROM [dwh_brightlearn_sales].[dbo].[dim_date] AS d
+    FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_date] AS d
     WHERE d.date_key = CAST(CONVERT(VARCHAR(8), c.d, 112) AS INT)
 )
 OPTION (MAXRECURSION 0);
@@ -83,5 +83,5 @@ GO
    ========================================== */
 
 SELECT *
-FROM [dwh_brightlearn_sales].[dbo].[dim_date]
+FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_date]
 ORDER BY full_date;

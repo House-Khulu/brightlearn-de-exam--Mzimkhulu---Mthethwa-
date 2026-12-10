@@ -29,7 +29,7 @@ BEGIN
             PRIMARY KEY (product_key),
         
         CONSTRAINT [uc_product]
-            UNIQUE (product_key)
+            UNIQUE (product_name, sku)
     );
 END;
 
