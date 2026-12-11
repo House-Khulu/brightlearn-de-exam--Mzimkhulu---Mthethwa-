@@ -1,0 +1,60 @@
+stg_dim_usps
+
+1. dim_customer 
+
+- EXEC [usp_create_stg_dim_customer];
+- EXEC [usp_load_stg_dim_customer];
+
+2. dim_product
+
+- EXEC [usp_create_stg_dim_product];
+- EXEC [usp_load_stg_dim_product];
+
+3. dim_cashier
+
+- EXEC [usp_create_stg_dim_cashier];
+- EXEC [usp_load_stg_dim_cashier];
+
+4. dim_store
+
+- EXEC [usp_create_stg_dim_store];
+- EXEC [usp_load_stg_dim_store];
+
+5. dim_payment_method
+
+- EXEC [usp_create_stg_dim_payment_method];
+- EXEC [usp_load_stg_dim_payment_method];
+
+
+
+
+clean_dim_usps
+
+1. dim_customer
+
+- EXEC [usp_create_clean_dim_customer];
+- EXEC [usp_load_clean_dim_customer];
+
+
+2. dim_product
+
+- EXEC [usp_create_clean_dim_product];
+- EXEC [usp_load_clean_dim_product];
+
+
+3. dim_cashier
+
+- EXEC [usp_create_clean_dim_cashier];
+- EXEC [usp_load_clean_dim_cashier];
+
+
+4. dim_store
+
+- EXEC [usp_create_clean_dim_store];
+- EXEC [usp_load_clean_dim_store];
+
+
+5. dim_payment_method
+
+- EXEC [usp_create_clean_dim_payment_method];
+- EXEC [usp_load_clean_dim_payment_method];

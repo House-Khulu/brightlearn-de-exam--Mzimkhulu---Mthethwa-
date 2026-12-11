@@ -1,0 +1,78 @@
+0. dim_date
+
+- EXEC [usp_create_dwh_dim_date];
+- EXEC [usp_load_dwh_dim_date];
+
+
+1. dim_loyalty_tier
+
+- EXEC [usp_create_dwh_dim_loyalty_tier];
+- EXEC [usp_load_dwh_dim_loyalty_tier];
+
+2. dim_province
+
+- EXEC [usp_create_dwh_dim_province];
+- EXEC [usp_load_dwh_dim_province];
+
+3. dim_city
+
+- EXEC [usp_create_dwh_dim_city];
+- EXEC [usp_load_dwh_dim_city];
+
+4. dim_email
+
+- EXEC [usp_create_dwh_dim_email];
+- EXEC [usp_load_dwh_dim_email];
+
+5. dim_custmer
+
+- EXEC [usp_create_dwh_dim_customer];
+- EXEC [usp_load_dwh_dim_customer];
+- EXEC [usp_add_fks_constraints_on_dwh_dim_customer];  ## PROCEED WITH CAUTION!
+
+6. dim_cashier
+
+- EXEC [usp_create_dwh_dim_cashier];
+- EXEC [usp_load_dwh_dim_cashier];
+
+7. dim_store
+
+- EXEC [usp_create_dwh_dim_store];
+- EXEC [usp_load_dwh_dim_store];
+
+8. dim_payment_method
+
+- EXEC [usp_create_dwh_dim_payment_method];
+- EXEC [usp_load_dwh_dim_payment_method];
+
+9. dim_category
+
+- EXEC [usp_create_dwh_dim_category];
+- EXEC [usp_load_dwh_dim_category];
+
+10. dim_sub_category
+
+- EXEC [usp_create_dwh_dim_sub_category];
+- EXEC [usp_load_dwh_dim_sub_category];
+
+11. dim_supplier
+
+- EXEC [usp_create_dwh_dim_supplier];
+- EXEC [usp_load_dwh_dim_supplier];
+
+12. dim_product
+
+- EXEC [usp_create_dwh_dim_product];
+- EXEC [usp_load_dwh_dim_product];
+
+13. fact_sales
+
+- EXEC [usp_create_fact_sales];
+- EXEC [usp_load_fact_sales];
+- EXEC [usp_add_fks_constraints_on_fact_sales];
+
+
+
+
+
+

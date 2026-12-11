@@ -58,3 +58,4 @@ GO
 SELECT * FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_sub_category];
 
 
+

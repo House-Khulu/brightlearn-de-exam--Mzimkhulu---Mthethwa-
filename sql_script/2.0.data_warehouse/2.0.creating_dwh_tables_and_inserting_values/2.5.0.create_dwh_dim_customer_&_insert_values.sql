@@ -30,7 +30,6 @@ BEGIN
         [customer_first_name] VARCHAR(250),
         [customer_last_name] VARCHAR(250),
         [customer_phone] VARCHAR(50),
-        [customer_since] DATE,
         [customer_since_date_key] INT,
         [customer_since_status] VARCHAR (50),
         [date_loaded] DATETIME2(0) NOT NULL DEFAULT GETDATE(),
@@ -45,10 +44,11 @@ BEGIN
 END;
 
 
-/* ================================================================================================
+/* ====================================================================
    INSERT INTO dwh_dim_customer (SAFE RERUN)
    1.SELECT DISTINCT Clause to return only unique values
    2.WHERE NOT EXISTS clause to avoid data duplication
+   3.STUFF FUNCTION to format the customer_phone
    =================================================================== */   
         
 
@@ -61,13 +61,6 @@ WITH customer_cte AS (
     p.[province_key],
     s.[customer_first_name],
     s.[customer_last_name],
-
-    COALESCE(FORMAT(TRY_CONVERT(BIGINT, s.[customer_phone]), '0## ### ####'),'UNKNOWN') AS customer_phone, 
-
-    CASE
-        WHEN s.customer_since = '9999-12-31' THEN -1
-        ELSE customer_since
-        END AS customer_since,
 
 
     CASE
@@ -83,9 +76,6 @@ WITH customer_cte AS (
     s.[customer_since_status]
 
 FROM [stg_brightlearn_sales].[dbo].[clean_dim_customer] AS s
-
-LEFT JOIN [dwh_brightlearn_sales].[dbo].[dim_date] AS d
-    ON s.customer_since = d.full_date
 
 
 LEFT JOIN [dwh_brightlearn_sales].[dbo].[dwh_dim_date] AS d
@@ -141,6 +131,9 @@ WHERE NOT EXISTS
 -----------------------
 
 SELECT * FROM [dwh_brightlearn_sales].[dbo].[dwh_dim_customer];
+
+
+
 
 
 

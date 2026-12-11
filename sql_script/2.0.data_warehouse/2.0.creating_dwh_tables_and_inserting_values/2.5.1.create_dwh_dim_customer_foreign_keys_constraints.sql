@@ -62,8 +62,6 @@ GO
 ---------------------------------------------------------------------------------
 --Rerunnable ALTER TABLE dwh_dim_customer – Add city_key as a foreign key
 ---------------------------------------------------------------------------------
-USE [dwh_brightlearn_sales];
-GO
 
 IF NOT EXISTS (
     SELECT 1

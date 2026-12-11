@@ -28,7 +28,7 @@ BEGIN
 )
 END;
 
-/* ================================================================================================
+/* ====================================================================
    INSERT INTO dwh_dim_loyalty_tier (SAFE RERUN)
    1.SELECT DISTINCT Clause to return only unique values
    2.WHERE NOT EXISTS clause to avoid data duplication
