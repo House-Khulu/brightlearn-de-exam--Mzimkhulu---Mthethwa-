@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="Localhost.dwh_brightlearn_sales"
+  DTS:DTSID="{767C8708-1707-4192-8A52-3B3AB8097B95}"
+  DTS:CreationName="OLEDB">
+  <DTS:PropertyExpression
+    DTS:Name="InitialCatalog">@[$Project::pDataWareHouse]</DTS:PropertyExpression>
+  <DTS:PropertyExpression
+    DTS:Name="ServerName">@[$Project::pServerName]</DTS:PropertyExpression>
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=Localhost;Initial Catalog=dwh_brightlearn_sales;Provider=SQLOLEDB.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-brightlearn_sales_etl_pipelines-{767C8708-1707-4192-8A52-3B3AB8097B95}Localhost.dwh_brightlearn_sales;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

@@ -1,10 +1,31 @@
 <?xml version="1.0"?>
 <SSIS:Parameters xmlns:SSIS="www.microsoft.com/SqlServer/SSIS">
   <SSIS:Parameter
-    SSIS:Name="ServerName">
+    SSIS:Name="pFilePath">
     <SSIS:Properties>
       <SSIS:Property
-        SSIS:Name="ID">{8662cb07-1499-4fdd-bf17-c86da0c52ba3}</SSIS:Property>
+        SSIS:Name="ID">{bd07dc7e-02d1-4bfd-a553-e7016ba2fbca}</SSIS:Property>
+      <SSIS:Property
+        SSIS:Name="CreationName"></SSIS:Property>
+      <SSIS:Property
+        SSIS:Name="Description"></SSIS:Property>
+      <SSIS:Property
+        SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
+      <SSIS:Property
+        SSIS:Name="Required">0</SSIS:Property>
+      <SSIS:Property
+        SSIS:Name="Sensitive">0</SSIS:Property>
+      <SSIS:Property
+        SSIS:Name="Value">C:\Users\House-Khulu\Desktop\brightlearn-de-exam--Mzimkhulu---Mthethwa-\raw_data</SSIS:Property>
+      <SSIS:Property
+        SSIS:Name="DataType">18</SSIS:Property>
+    </SSIS:Properties>
+  </SSIS:Parameter>
+  <SSIS:Parameter
+    SSIS:Name="pServerName">
+    <SSIS:Properties>
+      <SSIS:Property
+        SSIS:Name="ID">{7e242275-08ca-4e26-aa8c-0dfe1bdfc15a}</SSIS:Property>
       <SSIS:Property
         SSIS:Name="CreationName"></SSIS:Property>
       <SSIS:Property
@@ -22,31 +43,10 @@
     </SSIS:Properties>
   </SSIS:Parameter>
   <SSIS:Parameter
-    SSIS:Name="SourceFilePath">
+    SSIS:Name="pStagingDatabase">
     <SSIS:Properties>
       <SSIS:Property
-        SSIS:Name="ID">{6d85fc77-9c8e-46c3-bf53-a7b8e8b49ef4}</SSIS:Property>
-      <SSIS:Property
-        SSIS:Name="CreationName"></SSIS:Property>
-      <SSIS:Property
-        SSIS:Name="Description"></SSIS:Property>
-      <SSIS:Property
-        SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
-      <SSIS:Property
-        SSIS:Name="Required">0</SSIS:Property>
-      <SSIS:Property
-        SSIS:Name="Sensitive">0</SSIS:Property>
-      <SSIS:Property
-        SSIS:Name="Value">C:\Users\House-Khulu\Desktop\PRJS\brightlearn-de-exam--Mzimkhulu---Mthethwa-\raw_data</SSIS:Property>
-      <SSIS:Property
-        SSIS:Name="DataType">18</SSIS:Property>
-    </SSIS:Properties>
-  </SSIS:Parameter>
-  <SSIS:Parameter
-    SSIS:Name="StagingDatabaseName">
-    <SSIS:Properties>
-      <SSIS:Property
-        SSIS:Name="ID">{8586c236-04e6-4031-8bbf-de05c6cd6fb9}</SSIS:Property>
+        SSIS:Name="ID">{e9d786ac-18ee-4ad0-8e5c-925b31325aee}</SSIS:Property>
       <SSIS:Property
         SSIS:Name="CreationName"></SSIS:Property>
       <SSIS:Property
@@ -64,10 +64,10 @@
     </SSIS:Properties>
   </SSIS:Parameter>
   <SSIS:Parameter
-    SSIS:Name="DataWarehouseName">
+    SSIS:Name="pDataWareHouse">
     <SSIS:Properties>
       <SSIS:Property
-        SSIS:Name="ID">{f74404cb-30c0-4c3f-af90-13bb1c61c9e2}</SSIS:Property>
+        SSIS:Name="ID">{7b9486ab-4066-49e2-a899-387ce8ddf904}</SSIS:Property>
       <SSIS:Property
         SSIS:Name="CreationName"></SSIS:Property>
       <SSIS:Property
