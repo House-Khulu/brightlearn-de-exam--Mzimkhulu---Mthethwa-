@@ -124,7 +124,7 @@ BEGIN
     ADD 
         CONSTRAINT [fk_payment_method]
         FOREIGN KEY (payment_method_key)
-        REFERENCES [dwh_brightlearn_sales].[dbo].[dim_payment_method](payment_method_key);
+        REFERENCES [dwh_brightlearn_sales].[dbo].[dwh_dim_payment_method](payment_method_key);
 
  END;
  END;

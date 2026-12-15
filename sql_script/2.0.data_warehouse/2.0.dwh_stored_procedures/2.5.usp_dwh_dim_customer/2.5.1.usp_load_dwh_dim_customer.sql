@@ -34,7 +34,7 @@ WITH customer_cte AS (
         END AS customer_phone, 
 
     CASE
-        WHEN s.[customer_since] = '9999-12-31' THEN -1
+        WHEN s.[customer_since] = '9999-12-31' THEN 99991231
         ELSE d.date_key
     END AS customer_since_date_key,
 
@@ -89,5 +89,7 @@ WHERE NOT EXISTS
     AND dwh.[customer_last_name] = cc.[customer_last_name]
     AND dwh.[customer_phone] = cc.customer_phone
 );
+
 END;
 GO
+

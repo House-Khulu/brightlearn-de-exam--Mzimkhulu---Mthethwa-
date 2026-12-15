@@ -11,8 +11,8 @@
   DTS:LocaleID="7177"
   DTS:ObjectName="0 2 create_load_stg_dim_customer"
   DTS:PackageType="5"
-  DTS:VersionBuild="2"
-  DTS:VersionGUID="{8F2B4257-C7C5-4737-9C79-8602D9CB69B3}">
+  DTS:VersionBuild="3"
+  DTS:VersionGUID="{98B5A156-4116-41E1-A6DA-43869015B101}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -105,6 +105,10 @@
           Size="225,42"
           Id="Package\Create Staging Dim Customer"
           TopLeft="211,169" />
+        <NodeLayout
+          Size="217,42"
+          Id="Package\Load Staging Dim Customer"
+          TopLeft="275,294" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
           TopLeft="244.5,86">
@@ -139,10 +143,6 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="217,42"
-          Id="Package\Load Staging Dim Customer"
-          TopLeft="275,294" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
           TopLeft="323.5,211">

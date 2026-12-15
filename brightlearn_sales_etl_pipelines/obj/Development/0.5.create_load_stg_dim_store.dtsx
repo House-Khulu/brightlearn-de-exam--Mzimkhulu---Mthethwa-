@@ -11,8 +11,8 @@
   DTS:LocaleID="7177"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="3"
-  DTS:VersionGUID="{8D2D8F6A-FE00-46A8-9223-467F8D602EC8}">
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{6E041875-A475-4034-8670-51262DF39E7F}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -35,7 +35,6 @@
     <DTS:Executable
       DTS:refId="Package\Create Staging Dim Store"
       DTS:CreationName="Microsoft.ExecuteSQLTask"
-      DTS:Description="Create Staging Dim Customer"
       DTS:DTSID="{effa1de9-009c-4444-98d9-57486e2c9964}"
       DTS:ExecutableType="Microsoft.ExecuteSQLTask"
       DTS:LocaleID="-1"
@@ -52,7 +51,6 @@
     <DTS:Executable
       DTS:refId="Package\Load Staging Dim Store"
       DTS:CreationName="Microsoft.ExecuteSQLTask"
-      DTS:Description="Load Staging Dim Customer"
       DTS:DTSID="{80d4474f-e3e6-4a3e-90f9-73a1f1ede2ba}"
       DTS:ExecutableType="Microsoft.ExecuteSQLTask"
       DTS:LocaleID="-1"

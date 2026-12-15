@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">LOCALHOST</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAkaHkSb7CKU6eZbupXhlUNAAAAAACAAAAAAAQZgAAAAEAACAAAAA/6k4l+xRUQXY7nspL79zZWoOdmk2o+pJnHR9I28tN1wAAAAAOgAAAAAIAACAAAADdUnSRE1YPVHihC0bu5jBF+WGPBTD7vpf7onqKY3wvkZAAAAC2/eNC4nbtjlv+b4hentdakaHh7qrjIMswDxFffbXcjuNPyaxcWbnrICho+L/R9YeYE8NucpXEFspb4J6nHWQH5R8JVHyKsENWws/NMWyRpJptOnVJPQLON83pAH3ZOJtDSV1+OsmdkrJVRH21mNJ3y/UbIFQuqmTD9DKm0ybL8pKva8jXRgmFQYS8+HDdge5AAAAADaUoRXF58RmBo/AuZ029scmKQ0Ibbj3Iq3NOUCLK7BFUO41iOMtJdTiYvaCl6b/X4TvXnwRcw70L7zcVCK8NUw==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAkaHkSb7CKU6eZbupXhlUNAAAAAACAAAAAAAQZgAAAAEAACAAAACPkl7KLVIN+D1aLafPQJvd8eaLco+RhvuLaRjkFl9c9wAAAAAOgAAAAAIAACAAAAB6umycpp5EtFgJGK/oQshnnABaHHk030DcyV/mtE0eh5AAAAARi+L4fSMov9LLEamlnUyLOUF15cAnBR8yVGYB217sk8cQduYe4QTgH0f44xZIrgHbe9K3ioyPzG4REiMRPG30uLs372QW9kPZKpRksWxuhrqXjGHCpqmFADb+RMMAJ1XPRUNAXoGoVXKCYJfFWDLON7d0ZF5DA5IzGEKx+6pt5ZfNktS6zdPJPnC6GCQUei9AAAAAOrqmGGUu739ZkjRIsuravlgAYzWLAhRdVYHxa0Bf0aLyZ62oZzM8pedK6U0U/vTf6UrGp9AfsQo/UFRkbPBsqQ==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -36,11 +36,25 @@
           <SSIS:Package SSIS:Name="0.4.create_load_stg_dim_cashier.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="0.5.create_load_stg_dim_store.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="0.6.create_load_stg_dim_payment_method.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="1.1.create_clean_dim_customer.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="1.2.create_clean_dim_product.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="1.3.create_clean_dim_cashier.dtsx" SSIS:EntryPoint="1" />
           <SSIS:Package SSIS:Name="1.4.create_load_dim_store.dtsx" SSIS:EntryPoint="1" />
-          <SSIS:Package SSIS:Name="1.5.create_clean_dim_payment_method.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.1.create_load_dwh_dim_date.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="1.1.create_load_clean_dim_customer.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="1.2.create_load_clean_dim_product.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="1.3.create_load_clean_dim_cashier.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="1.5.create_load_clean_dim_payment_method.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.2.create_load_dwh_dim_loyalty_tier.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.3.create_load_dwh_dim_province.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.4.create_load_dwh_dim_city.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.5.create_load_dwh_dim_email.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.6.create_load_dwh_dim_customer.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.7.create_load_dwh_dim_cashier.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.8.create_load_dwh_dim_store.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.9.create_load_dwh_dim_payment_method.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.10.create_load_dwh_dim_category.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.11.create_load_dwh_dim_sub_category.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.12.create_load_dwh_dim_supplier.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.13.create_load_dwh_dim_product.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="2.14.create_load_fact_sales.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers>
           <SSIS:ConnectionManager SSIS:Name="Localhost.dwh_brightlearn_sales.conmgr" />
@@ -507,10 +521,10 @@
                 <SSIS:Property SSIS:Name="Name">0 2 create_load_stg_dim_customer</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{8F2B4257-C7C5-4737-9C79-8602D9CB69B3}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{98B5A156-4116-41E1-A6DA-43869015B101}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -524,10 +538,10 @@
                 <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{5EA51457-5B19-43C5-AAA6-F67970714C98}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{63E075EE-16ED-42B0-99D4-541524B7461D}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -541,10 +555,10 @@
                 <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">4</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">5</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{6BC73C71-5E0A-417B-A2CF-5379698AD53C}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{A176DF62-1666-4415-85EB-6431DF99C79B}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -558,10 +572,10 @@
                 <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">4</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{8D2D8F6A-FE00-46A8-9223-467F8D602EC8}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{6E041875-A475-4034-8670-51262DF39E7F}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -575,61 +589,10 @@
                 <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">4</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{D15FCDBE-F502-4DB6-83F2-76DBE3A8168B}</SSIS:Property>
-                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
-                <SSIS:Property SSIS:Name="Description">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
-              </SSIS:Properties>
-              <SSIS:Parameters />
-            </SSIS:PackageMetaData>
-            <SSIS:PackageMetaData SSIS:Name="1.1.create_clean_dim_customer.dtsx">
-              <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{78C2E913-7697-4C3F-9BA3-C486EC79E436}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionComments">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{7FFB80A5-4255-41ED-B342-C8338DC73348}</SSIS:Property>
-                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
-                <SSIS:Property SSIS:Name="Description">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
-              </SSIS:Properties>
-              <SSIS:Parameters />
-            </SSIS:PackageMetaData>
-            <SSIS:PackageMetaData SSIS:Name="1.2.create_clean_dim_product.dtsx">
-              <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{61424EAB-ADA9-4574-B4F3-F7BC6DED64B5}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionComments">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{F1A1A4F8-4479-4A13-91C1-78C00A67C5AC}</SSIS:Property>
-                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
-                <SSIS:Property SSIS:Name="Description">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
-              </SSIS:Properties>
-              <SSIS:Parameters />
-            </SSIS:PackageMetaData>
-            <SSIS:PackageMetaData SSIS:Name="1.3.create_clean_dim_cashier.dtsx">
-              <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{A388162F-C738-4211-971C-00DA30820187}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionComments">
-                </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{7073E8CE-EC39-48E6-B125-AF7EDD1A579E}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{5A3567AD-DA3C-4763-AEA1-FCB699E6FF81}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -643,10 +606,10 @@
                 <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{095F919A-FD2E-44EB-9B6B-AB6258F3A0ED}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{D19B0615-C7F2-4CCB-9E9E-FFCBA828C757}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -654,16 +617,305 @@
               </SSIS:Properties>
               <SSIS:Parameters />
             </SSIS:PackageMetaData>
-            <SSIS:PackageMetaData SSIS:Name="1.5.create_clean_dim_payment_method.dtsx">
+            <SSIS:PackageMetaData SSIS:Name="2.1.create_load_dwh_dim_date.dtsx">
               <SSIS:Properties>
-                <SSIS:Property SSIS:Name="ID">{158AD1A2-C5CE-4EEE-BBB5-76F3B9008150}</SSIS:Property>
-                <SSIS:Property SSIS:Name="Name">1 5 create_clean_dim_payment_method</SSIS:Property>
+                <SSIS:Property SSIS:Name="ID">{13250470-5DA8-4EA6-993E-22D30D96D6B5}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">6</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{5143C031-A428-4F30-A1DD-4F979375BFEB}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="1.1.create_load_clean_dim_customer.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{D28DAF40-5EFF-45D3-8245-0D1C3C1CAAC1}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">1 1 create_load_clean_dim_customer</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">6</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{76669F6A-920D-499E-A232-E3C56C6EE1EC}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="1.2.create_load_clean_dim_product.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{04045D4A-7B51-4171-A7E2-6445B42D1F1A}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">1 2 create_load_clean_dim_product</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">5</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{39E55027-8C66-4C56-9CA5-FC59D20C2815}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="1.3.create_load_clean_dim_cashier.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{D6F2EC14-63D2-4E8D-A2A3-5D36D6E19E52}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">1 3 create_load_clean_dim_cashier</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">4</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{D68E69DB-34A6-46C1-9D51-34500765AA77}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="1.5.create_load_clean_dim_payment_method.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{DFD811CF-BE58-4015-9586-D48D5476DC21}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">1 5 create_load_clean_dim_payment_method</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">5</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{9EAEB5B8-CF6C-4D0F-B62F-04009EB934F1}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.2.create_load_dwh_dim_loyalty_tier.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{0B333FB8-4A7A-4D48-8106-D4E99180C604}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{E5E9A5EA-8C69-4820-93EF-C4308475C704}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{84293045-CAD5-4B68-93E1-CE8D31192C45}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.3.create_load_dwh_dim_province.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{BE968D5D-FE37-4395-AD4B-0214D8A18305}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{CA566CED-9FAD-456A-8A1B-87AB5459EA31}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.4.create_load_dwh_dim_city.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{612F6753-9000-4323-986F-273F20809178}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{F08BE62B-D05C-40B6-B28D-C3D8552EA530}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.5.create_load_dwh_dim_email.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{6DF9B71E-42F0-4356-8EC9-536F06B25B6F}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{5142A823-061F-4E47-A2FD-7FD5E977F8DA}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.6.create_load_dwh_dim_customer.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{D3B24DD4-9320-414F-830C-29137DFC9850}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">5</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{BE01B755-6E0C-4C05-A4A2-D737B87C998A}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.7.create_load_dwh_dim_cashier.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{2A8461B4-3160-415D-8190-E3980CA6F0C8}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{8E377FC2-A50C-4F7F-9845-2D4709609E7E}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.8.create_load_dwh_dim_store.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{3D14D68F-6036-4977-ADCD-32025073753C}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{85F1FC51-F371-48CD-8E12-1E51EFA8CD51}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.9.create_load_dwh_dim_payment_method.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{6D99D07B-0078-42F3-99B3-80EF69DCC620}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{3B3D83E0-2606-4861-8D93-92D3580D4276}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.10.create_load_dwh_dim_category.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{728C0B08-9541-40A3-AD2B-C9DEB3F3EEF7}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{70358D24-4966-4159-99E1-D9E9E28154CD}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.11.create_load_dwh_dim_sub_category.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{7237073E-4B87-4602-993D-F6ACF36E1C17}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">2 11 create_load_dwh_dim_sub_category</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{82BBCD3F-44A7-40BB-BFD3-74D8D7C2DB3E}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.12.create_load_dwh_dim_supplier.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{78CDD232-5FEB-4DAC-965D-77EE72859147}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">2 12 create_load_dwh_dim_supplier</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">4</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{8A761D59-1F90-4F71-AC9B-44D4D5E8FB7B}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.13.create_load_dwh_dim_product.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{BDDF4806-FD7C-4935-BA3D-5BF3B8967656}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">2 13 create_load_dwh_dim_product</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">5</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{3C119D45-45DA-4F87-B6DE-B70F8483C884}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="2.14.create_load_fact_sales.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{B5E45CAD-4D1A-4925-9D85-D4D2CCFB2148}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">2</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{3BE21591-E053-47FF-B5A2-F3C4B8B54DE8}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>

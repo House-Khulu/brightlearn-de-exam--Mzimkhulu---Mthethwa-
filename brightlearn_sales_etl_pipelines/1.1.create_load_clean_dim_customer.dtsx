@@ -5,14 +5,14 @@
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="LOCALHOST"
   DTS:CreatorName="LOCALHOST\House-Khulu"
-  DTS:DTSID="{78C2E913-7697-4C3F-9BA3-C486EC79E436}"
+  DTS:DTSID="{D28DAF40-5EFF-45D3-8245-0D1C3C1CAAC1}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="7177"
-  DTS:ObjectName="Package1"
+  DTS:ObjectName="1 1 create_load_clean_dim_customer"
   DTS:PackageType="5"
-  DTS:VersionBuild="3"
-  DTS:VersionGUID="{7FFB80A5-4255-41ED-B342-C8338DC73348}">
+  DTS:VersionBuild="6"
+  DTS:VersionGUID="{76669F6A-920D-499E-A232-E3C56C6EE1EC}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -35,7 +35,6 @@
     <DTS:Executable
       DTS:refId="Package\Create Clean Dim Customer"
       DTS:CreationName="Microsoft.ExecuteSQLTask"
-      DTS:Description="Create Staging Dim Customer"
       DTS:DTSID="{aec8d562-1ded-4f3c-b6ce-d60fe5e6d485}"
       DTS:ExecutableType="Microsoft.ExecuteSQLTask"
       DTS:LocaleID="-1"
@@ -52,7 +51,6 @@
     <DTS:Executable
       DTS:refId="Package\Load Clean Dim Customer"
       DTS:CreationName="Microsoft.ExecuteSQLTask"
-      DTS:Description="Load Staging Dim Customer"
       DTS:DTSID="{27e66acf-d747-495e-8f9d-4070ea43fbd0}"
       DTS:ExecutableType="Microsoft.ExecuteSQLTask"
       DTS:LocaleID="-1"

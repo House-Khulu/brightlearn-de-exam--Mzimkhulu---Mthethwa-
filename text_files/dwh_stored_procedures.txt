@@ -2,6 +2,7 @@
 
 - EXEC [usp_create_dwh_dim_date];
 - EXEC [usp_load_dwh_dim_date];
+- EXEC [usp_add_special_date];
 
 
 1. dim_loyalty_tier
@@ -64,12 +65,13 @@
 
 - EXEC [usp_create_dwh_dim_product];
 - EXEC [usp_load_dwh_dim_product];
+- EXEC [usp_add_fks_constraints_on_dwh_dim_product]; ## PROCEED WITH CAUTION!
 
 13. fact_sales
 
 - EXEC [usp_create_fact_sales];
 - EXEC [usp_load_fact_sales];
-- EXEC [usp_add_fks_constraints_on_fact_sales];
+- EXEC [usp_add_fks_constraints_on_fact_sales]; ## PROCEED WITH CAUTION!
 
 
 
