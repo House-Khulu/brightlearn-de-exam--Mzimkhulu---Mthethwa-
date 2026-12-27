@@ -11,8 +11,8 @@
   DTS:LocaleID="7177"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="2"
-  DTS:VersionGUID="{3BE21591-E053-47FF-B5A2-F3C4B8B54DE8}">
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{43DA4369-1A5C-4370-943D-F0A0544F5B45}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -121,9 +121,13 @@
       <GraphLayout
         Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
+          Size="274,42"
+          Id="Package\Add Fact Sales Foreign Key Constraints"
+          TopLeft="318,419" />
+        <NodeLayout
           Size="217,42"
           Id="Package\Create And Load Fact Sales"
-          TopLeft="60,60" />
+          TopLeft="58,63" />
         <NodeLayout
           Size="167,42"
           Id="Package\Create Fact Sales"
@@ -132,36 +136,32 @@
           Size="158,42"
           Id="Package\Load Fact Sales"
           TopLeft="227,309" />
-        <NodeLayout
-          Size="274,42"
-          Id="Package\Add Fact Sales Foreign Key Constraints"
-          TopLeft="318,419" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
-          TopLeft="168.5,102">
+          TopLeft="166.5,105">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="78,82"
+              EndConnector="80,79"
               Start="0,0"
-              End="78,74.5">
+              End="80,71.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,37" />
+                    End="0,35.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,37"
-                    Point2="0,41"
-                    Point3="4,41" />
+                    Point1="0,35.5"
+                    Point2="0,39.5"
+                    Point3="4,39.5" />
                   <mssgle:LineSegment
-                    End="74,41" />
+                    End="76,39.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="74,41"
-                    Point2="78,41"
-                    Point3="78,45" />
+                    Point1="76,39.5"
+                    Point2="80,39.5"
+                    Point3="80,43.5" />
                   <mssgle:LineSegment
-                    End="78,74.5" />
+                    End="80,71.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>

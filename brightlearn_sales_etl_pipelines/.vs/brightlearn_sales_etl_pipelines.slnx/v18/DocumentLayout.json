@@ -1,12 +1,513 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.0.0.master_etl.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.0.0.master_etl.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.13.create_load_dwh_dim_product.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.13.create_load_dwh_dim_product.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.12.create_load_dwh_dim_supplier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.12.create_load_dwh_dim_supplier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.11.create_load_dwh_dim_sub_category.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.11.create_load_dwh_dim_sub_category.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.10.create_load_dwh_dim_category.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.10.create_load_dwh_dim_category.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.9.create_load_dwh_dim_payment_method.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.9.create_load_dwh_dim_payment_method.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.8.create_load_dwh_dim_store.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.8.create_load_dwh_dim_store.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.7.create_load_dwh_dim_cashier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.7.create_load_dwh_dim_cashier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.6.create_load_dwh_dim_customer.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.6.create_load_dwh_dim_customer.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.5.create_load_dwh_dim_email.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.5.create_load_dwh_dim_email.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.4.create_load_dwh_dim_city.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.4.create_load_dwh_dim_city.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.3.create_load_dwh_dim_province.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.3.create_load_dwh_dim_province.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.2.create_load_dwh_dim_loyalty_tier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.2.create_load_dwh_dim_loyalty_tier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.1.create_load_dwh_dim_date.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.1.create_load_dwh_dim_date.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.0.data_warehouse_sub_master.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.0.data_warehouse_sub_master.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.5.create_load_clean_dim_payment_method.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:1.5.create_load_clean_dim_payment_method.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.4.create_load_clean_dim_store.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:1.4.create_load_clean_dim_store.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.3.create_load_clean_dim_cashier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:1.3.create_load_clean_dim_cashier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.2.create_load_clean_dim_product.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:1.2.create_load_clean_dim_product.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.1.create_load_clean_dim_customer.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:1.1.create_load_clean_dim_customer.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.0.clean_sub_master.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:1.0.clean_sub_master.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.6.create_load_stg_dim_payment_method.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.6.create_load_stg_dim_payment_method.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.5.create_load_stg_dim_store.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.5.create_load_stg_dim_store.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.4.create_load_stg_dim_cashier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.4.create_load_stg_dim_cashier.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.3.create_load_stg_dim_product.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.3.create_load_stg_dim_product.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.2.create_load_stg_dim_customer.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.2.create_load_stg_dim_customer.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.1.load_raw_data_into_stg_db.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.1.load_raw_data_into_stg_db.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.0.staging_sub_master.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:0.0.staging_sub_master.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.14.create_load_fact_sales.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{8EBE21F9-EB6D-EA6D-7D5E-14E28D2014F7}|brightlearn_sales_etl_pipelines.dtproj|solutionrelative:2.14.create_load_fact_sales.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "2.9.create_load_dwh_dim_payment_method.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.9.create_load_dwh_dim_payment_method.dtsx",
+              "RelativeDocumentMoniker": "2.9.create_load_dwh_dim_payment_method.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.9.create_load_dwh_dim_payment_method.dtsx [Design]",
+              "RelativeToolTip": "2.9.create_load_dwh_dim_payment_method.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:20.783Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "2.10.create_load_dwh_dim_category.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.10.create_load_dwh_dim_category.dtsx",
+              "RelativeDocumentMoniker": "2.10.create_load_dwh_dim_category.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.10.create_load_dwh_dim_category.dtsx [Design]",
+              "RelativeToolTip": "2.10.create_load_dwh_dim_category.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:21.079Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "2.11.create_load_dwh_dim_sub_category.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.11.create_load_dwh_dim_sub_category.dtsx",
+              "RelativeDocumentMoniker": "2.11.create_load_dwh_dim_sub_category.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.11.create_load_dwh_dim_sub_category.dtsx [Design]",
+              "RelativeToolTip": "2.11.create_load_dwh_dim_sub_category.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:21.35Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "0.0.0.master_etl.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.0.0.master_etl.dtsx",
+              "RelativeDocumentMoniker": "0.0.0.master_etl.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.0.0.master_etl.dtsx [Design]",
+              "RelativeToolTip": "0.0.0.master_etl.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-27T11:08:47.998Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "2.13.create_load_dwh_dim_product.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.13.create_load_dwh_dim_product.dtsx",
+              "RelativeDocumentMoniker": "2.13.create_load_dwh_dim_product.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.13.create_load_dwh_dim_product.dtsx [Design]",
+              "RelativeToolTip": "2.13.create_load_dwh_dim_product.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:21.919Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "2.8.create_load_dwh_dim_store.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.8.create_load_dwh_dim_store.dtsx",
+              "RelativeDocumentMoniker": "2.8.create_load_dwh_dim_store.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.8.create_load_dwh_dim_store.dtsx [Design]",
+              "RelativeToolTip": "2.8.create_load_dwh_dim_store.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:20.477Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "2.7.create_load_dwh_dim_cashier.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.7.create_load_dwh_dim_cashier.dtsx",
+              "RelativeDocumentMoniker": "2.7.create_load_dwh_dim_cashier.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.7.create_load_dwh_dim_cashier.dtsx [Design]",
+              "RelativeToolTip": "2.7.create_load_dwh_dim_cashier.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:20.158Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "2.12.create_load_dwh_dim_supplier.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.12.create_load_dwh_dim_supplier.dtsx",
+              "RelativeDocumentMoniker": "2.12.create_load_dwh_dim_supplier.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.12.create_load_dwh_dim_supplier.dtsx [Design]",
+              "RelativeToolTip": "2.12.create_load_dwh_dim_supplier.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:21.634Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "2.6.create_load_dwh_dim_customer.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.6.create_load_dwh_dim_customer.dtsx",
+              "RelativeDocumentMoniker": "2.6.create_load_dwh_dim_customer.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.6.create_load_dwh_dim_customer.dtsx [Design]",
+              "RelativeToolTip": "2.6.create_load_dwh_dim_customer.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:19.676Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "2.5.create_load_dwh_dim_email.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.5.create_load_dwh_dim_email.dtsx",
+              "RelativeDocumentMoniker": "2.5.create_load_dwh_dim_email.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.5.create_load_dwh_dim_email.dtsx [Design]",
+              "RelativeToolTip": "2.5.create_load_dwh_dim_email.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:19.294Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "2.4.create_load_dwh_dim_city.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.4.create_load_dwh_dim_city.dtsx",
+              "RelativeDocumentMoniker": "2.4.create_load_dwh_dim_city.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.4.create_load_dwh_dim_city.dtsx [Design]",
+              "RelativeToolTip": "2.4.create_load_dwh_dim_city.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:18.899Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "2.3.create_load_dwh_dim_province.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.3.create_load_dwh_dim_province.dtsx",
+              "RelativeDocumentMoniker": "2.3.create_load_dwh_dim_province.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.3.create_load_dwh_dim_province.dtsx [Design]",
+              "RelativeToolTip": "2.3.create_load_dwh_dim_province.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:18.408Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "2.2.create_load_dwh_dim_loyalty_tier.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.2.create_load_dwh_dim_loyalty_tier.dtsx",
+              "RelativeDocumentMoniker": "2.2.create_load_dwh_dim_loyalty_tier.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.2.create_load_dwh_dim_loyalty_tier.dtsx [Design]",
+              "RelativeToolTip": "2.2.create_load_dwh_dim_loyalty_tier.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:17.83Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "2.1.create_load_dwh_dim_date.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.1.create_load_dwh_dim_date.dtsx",
+              "RelativeDocumentMoniker": "2.1.create_load_dwh_dim_date.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.1.create_load_dwh_dim_date.dtsx [Design]",
+              "RelativeToolTip": "2.1.create_load_dwh_dim_date.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:17.194Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "2.0.data_warehouse_sub_master.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.0.data_warehouse_sub_master.dtsx",
+              "RelativeDocumentMoniker": "2.0.data_warehouse_sub_master.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.0.data_warehouse_sub_master.dtsx [Design]",
+              "RelativeToolTip": "2.0.data_warehouse_sub_master.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-27T11:08:21.764Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "1.5.create_load_clean_dim_payment_method.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.5.create_load_clean_dim_payment_method.dtsx",
+              "RelativeDocumentMoniker": "1.5.create_load_clean_dim_payment_method.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.5.create_load_clean_dim_payment_method.dtsx [Design]",
+              "RelativeToolTip": "1.5.create_load_clean_dim_payment_method.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:25.434Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "1.4.create_load_clean_dim_store.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.4.create_load_clean_dim_store.dtsx",
+              "RelativeDocumentMoniker": "1.4.create_load_clean_dim_store.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.4.create_load_clean_dim_store.dtsx [Design]",
+              "RelativeToolTip": "1.4.create_load_clean_dim_store.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:24.962Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "1.3.create_load_clean_dim_cashier.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.3.create_load_clean_dim_cashier.dtsx",
+              "RelativeDocumentMoniker": "1.3.create_load_clean_dim_cashier.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.3.create_load_clean_dim_cashier.dtsx [Design]",
+              "RelativeToolTip": "1.3.create_load_clean_dim_cashier.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:24.486Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "1.2.create_load_clean_dim_product.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.2.create_load_clean_dim_product.dtsx",
+              "RelativeDocumentMoniker": "1.2.create_load_clean_dim_product.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.2.create_load_clean_dim_product.dtsx [Design]",
+              "RelativeToolTip": "1.2.create_load_clean_dim_product.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:23.993Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "1.1.create_load_clean_dim_customer.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.1.create_load_clean_dim_customer.dtsx",
+              "RelativeDocumentMoniker": "1.1.create_load_clean_dim_customer.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.1.create_load_clean_dim_customer.dtsx [Design]",
+              "RelativeToolTip": "1.1.create_load_clean_dim_customer.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:23.568Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "1.0.clean_sub_master.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.0.clean_sub_master.dtsx",
+              "RelativeDocumentMoniker": "1.0.clean_sub_master.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\1.0.clean_sub_master.dtsx [Design]",
+              "RelativeToolTip": "1.0.clean_sub_master.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:23.263Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "0.6.create_load_stg_dim_payment_method.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.6.create_load_stg_dim_payment_method.dtsx",
+              "RelativeDocumentMoniker": "0.6.create_load_stg_dim_payment_method.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.6.create_load_stg_dim_payment_method.dtsx [Design]",
+              "RelativeToolTip": "0.6.create_load_stg_dim_payment_method.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:08.868Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "0.5.create_load_stg_dim_store.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.5.create_load_stg_dim_store.dtsx",
+              "RelativeDocumentMoniker": "0.5.create_load_stg_dim_store.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.5.create_load_stg_dim_store.dtsx [Design]",
+              "RelativeToolTip": "0.5.create_load_stg_dim_store.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:08.51Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "0.4.create_load_stg_dim_cashier.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.4.create_load_stg_dim_cashier.dtsx",
+              "RelativeDocumentMoniker": "0.4.create_load_stg_dim_cashier.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.4.create_load_stg_dim_cashier.dtsx [Design]",
+              "RelativeToolTip": "0.4.create_load_stg_dim_cashier.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:08.202Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "0.3.create_load_stg_dim_product.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.3.create_load_stg_dim_product.dtsx",
+              "RelativeDocumentMoniker": "0.3.create_load_stg_dim_product.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.3.create_load_stg_dim_product.dtsx [Design]",
+              "RelativeToolTip": "0.3.create_load_stg_dim_product.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:07.666Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "0.2.create_load_stg_dim_customer.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.2.create_load_stg_dim_customer.dtsx",
+              "RelativeDocumentMoniker": "0.2.create_load_stg_dim_customer.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.2.create_load_stg_dim_customer.dtsx [Design]",
+              "RelativeToolTip": "0.2.create_load_stg_dim_customer.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:06.849Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "0.1.load_raw_data_into_stg_db.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.1.load_raw_data_into_stg_db.dtsx",
+              "RelativeDocumentMoniker": "0.1.load_raw_data_into_stg_db.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.1.load_raw_data_into_stg_db.dtsx [Design]",
+              "RelativeToolTip": "0.1.load_raw_data_into_stg_db.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:25:05.308Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "0.0.staging_sub_master.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.0.staging_sub_master.dtsx",
+              "RelativeDocumentMoniker": "0.0.staging_sub_master.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\0.0.staging_sub_master.dtsx [Design]",
+              "RelativeToolTip": "0.0.staging_sub_master.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-21T13:31:38.793Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "2.14.create_load_fact_sales.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.14.create_load_fact_sales.dtsx",
+              "RelativeDocumentMoniker": "2.14.create_load_fact_sales.dtsx",
+              "ToolTip": "C:\\Users\\House-Khulu\\Desktop\\brightlearn-de-exam--Mzimkhulu---Mthethwa-\\brightlearn_sales_etl_pipelines\\2.14.create_load_fact_sales.dtsx [Design]",
+              "RelativeToolTip": "2.14.create_load_fact_sales.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFTSURBVDhPY2QAgqUbD/8H0bjAu49fGG7fvZ8\u002BqTFrFlQIAv7/h\u002BgDGfDv71\u002BcePKi7f9NPZP/59VPSwNrQAJMUJogaK0pZDh\u002B6uxMdEOINqC6pR9MgwwBM6CABUqDQcWCa1AWA0NHghac//k9G0NcZAiYvWj5GjANAxgu\u002BC2rAcYwAGJz6NkxZEe7QUVQAYYBrI9vgDEMwPhffkEFsAFCsfDp\u002B9//D98jYgOqDQwIBiLI5vc/GBjefP/PwMLGARVFABQDQIEGwyCArPnNdwaGf1iSG85ARNb8\u002BhsDwweQAb\u002BBAmgAZyAia371lYHh7MnrDI9/yzA4hhQwlM29/J/BeCbYPSjpABT3MJvf//jP8BZoK4j95TfE7SD5hy\u002B\u002BMFy5846hCyyCZMDUpbugLFxABq75zPU3UDGoAaDchp7C0AHI6TDNyAaAszNRAOpnFHA2nREAjMTvHMVXB8cAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-12-22T23:26:22.578Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

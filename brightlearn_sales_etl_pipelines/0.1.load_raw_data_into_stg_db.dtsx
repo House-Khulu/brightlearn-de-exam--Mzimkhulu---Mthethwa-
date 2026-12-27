@@ -11,11 +11,21 @@
   DTS:LocaleID="7177"
   DTS:ObjectName="0 1 load_raw_data_into_stg_db"
   DTS:PackageType="5"
-  DTS:VersionBuild="14"
-  DTS:VersionGUID="{BD7419C0-7A70-46D0-94DA-CE54BAED25EB}">
+  DTS:VersionBuild="21"
+  DTS:VersionGUID="{C8A93A61-7211-417B-828D-03F234F5BF69}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
-  <DTS:Variables />
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{0F9A45A8-348D-44CA-8C55-686A0A39CADB}"
+      DTS:IncludeInDebugDump="6789"
+      DTS:Namespace="User"
+      DTS:ObjectName="RowCount">
+      <DTS:VariableValue
+        DTS:DataType="3">0</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
   <DTS:Executables>
     <DTS:Executable
       DTS:refId="Package\Load Raw Data Into Staging Database"
@@ -1303,13 +1313,47 @@
                 </output>
               </outputs>
             </component>
+            <component
+              refId="Package\Load Raw Data Into Staging Database\Row Count"
+              componentClassID="Microsoft.RowCount"
+              contactInfo="Row Count;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Counts rows as they pass through a data flow. For example, use the number of rows processed to determine whether or not to perform cleanup operations, or update text in an e-mail message to communicate processing status."
+              name="Row Count">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable to hold the row count."
+                  name="VariableName">User::RowCount</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\Load Raw Data Into Staging Database\Row Count.Inputs[Row Count Input 1]"
+                  hasSideEffects="true"
+                  name="Row Count Input 1">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load Raw Data Into Staging Database\Row Count.Outputs[Row Count Output 1]"
+                  name="Row Count Output 1"
+                  synchronousInputId="Package\Load Raw Data Into Staging Database\Row Count.Inputs[Row Count Input 1]">
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
           </components>
           <paths>
             <path
               refId="Package\Load Raw Data Into Staging Database.Paths[Flat File Source Output]"
-              endId="Package\Load Raw Data Into Staging Database\OLE DB Destination - Brightlearn Staging Database.Inputs[OLE DB Destination Input]"
+              endId="Package\Load Raw Data Into Staging Database\Row Count.Inputs[Row Count Input 1]"
               name="Flat File Source Output"
               startId="Package\Load Raw Data Into Staging Database\Flat File Source - Brightlearn Sales CSV.Outputs[Flat File Source Output]" />
+            <path
+              refId="Package\Load Raw Data Into Staging Database.Paths[Row Count Output 1]"
+              endId="Package\Load Raw Data Into Staging Database\OLE DB Destination - Brightlearn Staging Database.Inputs[OLE DB Destination Input]"
+              name="Row Count Output 1"
+              startId="Package\Load Raw Data Into Staging Database\Row Count.Outputs[Row Count Output 1]" />
           </paths>
         </pipeline>
       </DTS:ObjectData>
@@ -1391,7 +1435,11 @@
     design-time-name="Package\Load Raw Data Into Staging Database">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="133,42"
+          Id="Package\Load Raw Data Into Staging Database\Row Count"
+          TopLeft="448,213" />
         <NodeLayout
           Size="275,42"
           Id="Package\Load Raw Data Into Staging Database\Flat File Source - Brightlearn Sales CSV"
@@ -1399,39 +1447,77 @@
         <NodeLayout
           Size="330,42"
           Id="Package\Load Raw Data Into Staging Database\OLE DB Destination - Brightlearn Staging Database"
-          TopLeft="416,234" />
+          TopLeft="382,303" />
+        <EdgeLayout
+          Id="Package\Load Raw Data Into Staging Database.Paths[Row Count Output 1]"
+          TopLeft="514.5,255">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="32.5,48"
+              Start="0,0"
+              End="32.5,40.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,20" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,20"
+                    Point2="0,24"
+                    Point3="4,24" />
+                  <mssgle:LineSegment
+                    End="28.5,24" />
+                  <mssgle:CubicBezierSegment
+                    Point1="28.5,24"
+                    Point2="32.5,24"
+                    Point3="32.5,28" />
+                  <mssgle:LineSegment
+                    End="32.5,40.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Load Raw Data Into Staging Database.Paths[Flat File Source Output]"
           TopLeft="482.5,138">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="98.5,96"
+              EndConnector="32,75"
               Start="0,0"
-              End="98.5,88.5">
+              End="32,67.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,44" />
+                    End="0,33.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,44"
-                    Point2="0,48"
-                    Point3="4,48" />
+                    Point1="0,33.5"
+                    Point2="0,37.5"
+                    Point3="4,37.5" />
                   <mssgle:LineSegment
-                    End="94.5,48" />
+                    End="28,37.5" />
                   <mssgle:CubicBezierSegment
-                    Point1="94.5,48"
-                    Point2="98.5,48"
-                    Point3="98.5,52" />
+                    Point1="28,37.5"
+                    Point2="32,37.5"
+                    Point3="32,41.5" />
                   <mssgle:LineSegment
-                    End="98.5,88.5" />
+                    End="32,67.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>

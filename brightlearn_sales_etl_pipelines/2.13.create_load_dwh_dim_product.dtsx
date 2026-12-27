@@ -11,8 +11,8 @@
   DTS:LocaleID="7177"
   DTS:ObjectName="2 13 create_load_dwh_dim_product"
   DTS:PackageType="5"
-  DTS:VersionBuild="5"
-  DTS:VersionGUID="{3C119D45-45DA-4F87-B6DE-B70F8483C884}">
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{D519A684-9889-47F2-81AF-A7C2468F9562}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />

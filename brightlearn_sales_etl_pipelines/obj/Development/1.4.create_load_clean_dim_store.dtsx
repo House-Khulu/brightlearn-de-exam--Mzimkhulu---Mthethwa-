@@ -1,18 +1,18 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
   DTS:refId="Package"
   DTS:CreationDate="12/15/2026 4:28:44 PM"
   DTS:CreationName="Microsoft.Package"
   DTS:CreatorComputerName="LOCALHOST"
   DTS:CreatorName="LOCALHOST\House-Khulu"
-  DTS:DTSID="{4F29FA47-AAB1-4754-9C9A-88B618D49F80}"
+  DTS:DTSID="{0DE3EF6C-62B3-4A81-BD56-A6C9D2B79597}"
   DTS:ExecutableType="Microsoft.Package"
   DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="7177"
-  DTS:ObjectName="Package1"
+  DTS:ObjectName="1 4 create_load_clean_dim_store"
   DTS:PackageType="5"
-  DTS:VersionBuild="2"
-  DTS:VersionGUID="{D19B0615-C7F2-4CCB-9E9E-FFCBA828C757}">
+  DTS:VersionBuild="5"
+  DTS:VersionGUID="{E9A54265-BF0F-40C5-9861-FA096BFC37EC}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />

@@ -2,13 +2,13 @@
 <BuildLog xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <ProjectInfo>
     <Name>brightlearn_sales_etl_pipelines</Name>
-    <LastWriteTime>2026-12-15T22:22:46.6771987Z</LastWriteTime>
+    <LastWriteTime>2026-12-27T11:40:09.7209713Z</LastWriteTime>
     <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
   </ProjectInfo>
   <LastBuildInfos>
     <ProjectBuildItemInfo>
       <Name>0.1.load_raw_data_into_stg_db.dtsx</Name>
-      <LastWriteTime>2026-12-15T13:03:43.5795865Z</LastWriteTime>
+      <LastWriteTime>2026-12-27T10:29:35.1237342Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
@@ -33,12 +33,7 @@
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>0.6.create_load_stg_dim_payment_method.dtsx</Name>
-      <LastWriteTime>2026-12-15T18:12:07.561171Z</LastWriteTime>
-      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
-    </ProjectBuildItemInfo>
-    <ProjectBuildItemInfo>
-      <Name>1.4.create_load_dim_store.dtsx</Name>
-      <LastWriteTime>2026-12-15T18:10:31.109972Z</LastWriteTime>
+      <LastWriteTime>2026-12-27T11:03:20.257088Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
@@ -123,12 +118,37 @@
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>2.13.create_load_dwh_dim_product.dtsx</Name>
-      <LastWriteTime>2026-12-15T22:16:44.2608248Z</LastWriteTime>
+      <LastWriteTime>2026-12-27T11:40:09.5659553Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>2.14.create_load_fact_sales.dtsx</Name>
-      <LastWriteTime>2026-12-15T23:27:04.4891346Z</LastWriteTime>
+      <LastWriteTime>2026-12-16T10:25:33.5533094Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>1.4.create_load_clean_dim_store.dtsx</Name>
+      <LastWriteTime>2026-12-27T11:26:28.4106579Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>0.0.staging_sub_master.dtsx</Name>
+      <LastWriteTime>2026-12-23T10:27:02.9711123Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>1.0.clean_sub_master.dtsx</Name>
+      <LastWriteTime>2026-12-27T11:08:47.349963Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>2.0.data_warehouse_sub_master.dtsx</Name>
+      <LastWriteTime>2026-12-27T11:40:09.5829138Z</LastWriteTime>
+      <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
+    </ProjectBuildItemInfo>
+    <ProjectBuildItemInfo>
+      <Name>0.0.0.master_etl.dtsx</Name>
+      <LastWriteTime>2026-12-27T10:29:34.4078509Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
   </LastBuildInfos>

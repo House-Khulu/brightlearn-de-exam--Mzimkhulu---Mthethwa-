@@ -11,8 +11,8 @@
   DTS:LocaleID="7177"
   DTS:ObjectName="2 13 create_load_dwh_dim_product"
   DTS:PackageType="5"
-  DTS:VersionBuild="5"
-  DTS:VersionGUID="{3C119D45-45DA-4F87-B6DE-B70F8483C884}">
+  DTS:VersionBuild="8"
+  DTS:VersionGUID="{E6491E00-134C-47E7-A6CB-100D8CC57BA4}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -78,7 +78,7 @@
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{767C8708-1707-4192-8A52-3B3AB8097B95}"
-          SQLTask:SqlStatementSource="EXEC [usp_load_dwh_dim_product];" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          SQLTask:SqlStatementSource="EXEC [usp_load_dwh_dim_prodct];" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
   </DTS:Executables>
