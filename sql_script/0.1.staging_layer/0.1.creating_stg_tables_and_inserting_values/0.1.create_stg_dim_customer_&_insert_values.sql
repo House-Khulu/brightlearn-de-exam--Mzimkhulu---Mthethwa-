@@ -140,6 +140,7 @@ cte_combined AS (
     SELECT * FROM cte_nulls
 )
 
+
 INSERT INTO [stg_brightlearn_sales].[dbo].[stg_dim_customer]
 (
     [customer_first_name],

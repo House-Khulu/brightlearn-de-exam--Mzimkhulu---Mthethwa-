@@ -57,7 +57,6 @@ WITH cte_fact_sales AS
 (
     SELECT
 
-        -- Transaction Date Key
         CONVERT(
             INT,
             CONVERT(
@@ -77,11 +76,9 @@ WITH cte_fact_sales AS
         pr.product_key,
         p.payment_method_key,
 
-        -- Transaction Amount
         TRY_CONVERT(DECIMAL(10,2), r.transaction_amount)
             AS transaction_amount,
 
-        -- Transaction Amount Status
         CASE
             WHEN r.transaction_amount IS NULL
                 THEN 'MISSING'
