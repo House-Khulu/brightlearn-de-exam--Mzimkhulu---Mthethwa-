@@ -142,7 +142,7 @@ The main technical objectives are:
 - `sql_script/` contains implementation scripts organised by logical implementation layer.
 - `brightlearn_sales_etl_pipelines/` contains the Visual Studio SSIS solution, packages, connection managers, and build outputs.
 - `text_files/` records the stored-procedure execution lists used by the staged and warehouse ETL.
-- `data_isuues_report/` documents source-data issues and transformations with supporting screenshots.
+- `data_issues_report/` documents source-data issues and transformations with supporting screenshots.
 - `screenshots/etl_screenshots/` demonstrates SSIS and SQL Server execution results.
 - `project_assessment_requirements_&_instructions/` contains the assessment source material and raw-data copy supplied with the project.
 
