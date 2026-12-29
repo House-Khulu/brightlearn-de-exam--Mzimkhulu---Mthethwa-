@@ -121,7 +121,7 @@ The main technical objectives are:
 |-- text_files/
 |   |-- stg_&_clean_stored_procedures.txt
 |   `-- dwh_stored_procedures.txt
-|-- data_isuues_report/
+|-- data_issues_report/
 |   |-- brightlearn_report.md
 |   `-- data_issues/
 |-- screenshots/
@@ -436,7 +436,7 @@ The DWH date and independent dimensions must exist before `dwh_dim_customer` and
 
 ## 6. Data Quality Findings Report
 
-The full report is available at [data_isuues_report/brightlearn_report.md](data_isuues_report/brightlearn_report.md). It is the repository's documented record of data profiling decisions.
+The full report is available at [data_issues_report/brightlearn_report.md](data_issues_report/brightlearn_report.md). It is the repository's documented record of data profiling decisions.
 
 The assessment identified:
 
