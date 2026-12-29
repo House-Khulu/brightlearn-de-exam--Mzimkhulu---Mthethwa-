@@ -58,7 +58,7 @@ Duplicate customer information was identified during customer data preparation. 
 #### Final Results After Combining The Three CTEs : UNION was preferred over UNION ALL to avoid duplication of records
 ![Results](./data_issues/0.1.stg_dim_cust_finalized.png) 
 
-- The use of the four CTEs turned out to be useful as the dupliactes values were dealt with and **the number of rows were reduced from 89 to 51, meaning 38 rows were eliminated**
+- The use of the four CTEs turned out to be useful as the duplicates values were dealt with and **the number of rows were reduced from 89 to 51, meaning 38 rows were eliminated**
 
 - On the Clean Layer, The NULL values were replaced with 'UNKNOWN' value to allow for Data Analysis and Reporting
 
@@ -99,7 +99,7 @@ The category records contained NULL values and duplicate values were identified 
 #### Final Results After Combining Both CTEs : UNION was preferred over UNION ALL to avoid duplication of records
 ![Final Results](./data_issues/0.2.stg_dim_prod_final.png)
 
-- The use of the three CTEs turned out to be useful as the dupliactes values were dealt with and **the number of rows were reduced from 68 to 44, meaning 24 rows were eliminated**
+- The use of the three CTEs turned out to be useful as the duplicates values were dealt with and **the number of rows were reduced from 68 to 44, meaning 24 rows were eliminated**
 
 - From the duplication records and after applying the CTEs, there was ONLY one NULL value found on the **catgeory column**
 
@@ -202,8 +202,6 @@ The category records contained NULL values and duplicate values were identified 
 ![Records](./data_issues/2.2.dim-date-sp_insert.png)
 
 ---
-
-Dealing With The Issues On The Data Warehouse Layer(Gold)
 
 #### I only introduced the **Surrogate Keys** of all the dimension tables on the Data Warehouse Layer because the Data Warehouse needs to manage its own relationships, historical records, and integration independently of the source systems.
 
