@@ -8,6 +8,8 @@
         <UseWinAuth>false</UseWinAuth>
         <WinAuthUserName />
         <WinAuthDomain />
+        <ServerName>Localhost</ServerName>
+        <PathOnServer>/SSISDB/brightlearn_sales_etl/brightlearn_sales_etl_pipelines</PathOnServer>
         <UserIDs />
         <UserPasswords />
         <OfflineMode>false</OfflineMode>

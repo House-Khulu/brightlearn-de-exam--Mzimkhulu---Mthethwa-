@@ -118,7 +118,7 @@
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>2.13.create_load_dwh_dim_product.dtsx</Name>
-      <LastWriteTime>2026-12-27T11:40:09.5659553Z</LastWriteTime>
+      <LastWriteTime>2026-12-27T11:53:36.8913648Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
@@ -133,7 +133,7 @@
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>0.0.staging_sub_master.dtsx</Name>
-      <LastWriteTime>2026-12-23T10:27:02.9711123Z</LastWriteTime>
+      <LastWriteTime>2026-12-29T17:37:10.9090484Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
@@ -148,7 +148,7 @@
     </ProjectBuildItemInfo>
     <ProjectBuildItemInfo>
       <Name>0.0.0.master_etl.dtsx</Name>
-      <LastWriteTime>2026-12-27T10:29:34.4078509Z</LastWriteTime>
+      <LastWriteTime>2026-12-27T11:57:49.7754305Z</LastWriteTime>
       <LastKnownProtectionLevel>EncryptSensitiveWithUserKey</LastKnownProtectionLevel>
     </ProjectBuildItemInfo>
   </LastBuildInfos>

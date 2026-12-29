@@ -145,4 +145,4 @@ SELECT * FROM [etl_log_db].[dbo].[event_handlers];
 
 
 --TRUNCATE TABLE [etl_log_db].[dbo].[log_table];
---DROP TABLE [etl_log_db].[dbo].[config_ssis_package];
+

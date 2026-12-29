@@ -11,8 +11,8 @@
   DTS:LocaleID="7177"
   DTS:ObjectName="0 0 staging_sub_master"
   DTS:PackageType="5"
-  DTS:VersionBuild="47"
-  DTS:VersionGUID="{62D8BF2F-B022-4D37-A3CF-4120C5C7C266}">
+  DTS:VersionBuild="48"
+  DTS:VersionGUID="{EB377675-62FD-447E-AFE0-DD23DE909DAE}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -380,14 +380,14 @@ SELECT '"+ @[User::PackageName] +"', 'package_started', GETDATE()
           PanelSize="249,297"
           Size="249,340"
           Id="Package\Foreach Loop Container"
-          TopLeft="82,200" />
+          TopLeft="337,146" />
         <NodeLayout
           Size="229,42"
           Id="Package\Get Packages To Be Executed"
-          TopLeft="92,121" />
+          TopLeft="347,67" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
-          TopLeft="206.5,163">
+          TopLeft="461.5,109">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"

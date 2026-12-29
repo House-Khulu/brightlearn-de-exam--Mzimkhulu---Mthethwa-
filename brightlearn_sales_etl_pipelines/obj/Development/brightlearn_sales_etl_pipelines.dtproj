@@ -26,7 +26,7 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">LOCALHOST</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAkaHkSb7CKU6eZbupXhlUNAAAAAACAAAAAAAQZgAAAAEAACAAAADu1S6Rbn2EtCRE2m3EXTWGTMAeN6DAF443T/tJ+XZadgAAAAAOgAAAAAIAACAAAACyrr9XQZjtK/3IlB1ksFoEShrsB9PDGuSedz5TBCoU4pAAAAAiHfSE1Rt1YUm3UZlgW6xB0vz6yPBGNiLb35QFm/kmifPUkV3pwrxpM+6ER8WXDe3hWeu3CCeQS3SdghgNFy64kTuPb0ZUaD6xva4qpK8+X9aWyNZM4ZsQas+ghTjwnBAHdBnoXdzaHPR0ePmqW4Mu8HSIiuh8na0JKC+4G8ztNLIZYFvBB4gb2MOt8wmpE/JAAAAAoRjBy/QwVR96oouHozYRz9YB1gFkr5uzcBXUC5KxQd2sn44H4y79jo/lwT0WkB7SsXdwMdVwq4of8iJvO6dfig==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAkaHkSb7CKU6eZbupXhlUNAAAAAACAAAAAAAQZgAAAAEAACAAAADDa9B6vXhHcPeYymx7we/JqDqyg/t0AeCCd7Z1w0eIeAAAAAAOgAAAAAIAACAAAAA+THJU3JlAaEKONO5Q5NK9wR+Da67BMcAt1LKsSGD+GZAAAACFt/5hT0uSchij3VnSGBhbISSaClB3VS+5T8dGdALG3biZwcADFLhqLKCyuIknZvFKC1XOOKowniFM3M6bY4G7iimawicKGFPwPjwjslzyHcjNpqDVhaWC3jvxahaGO8V1RaN1SIstRjY4yva6WIre+eMKK971GuRQGEy3xpillYPdLKxMwl0ZuWJeeW+fm2FAAAAApbneOKgspiil0/Nhkta6cIKzSqYMPl9G7X3zy3KQS+ZMwO4fbueuhKBV7bROKytV4p7CGB4Q+/TWlsNXTD2EOA==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
@@ -882,10 +882,10 @@
                 <SSIS:Property SSIS:Name="Name">2 13 create_load_dwh_dim_product</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">9</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{E6491E00-134C-47E7-A6CB-100D8CC57BA4}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{D519A684-9889-47F2-81AF-A7C2468F9562}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -933,10 +933,10 @@
                 <SSIS:Property SSIS:Name="Name">0 0 staging_sub_master</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">47</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">48</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{62D8BF2F-B022-4D37-A3CF-4120C5C7C266}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{EB377675-62FD-447E-AFE0-DD23DE909DAE}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
