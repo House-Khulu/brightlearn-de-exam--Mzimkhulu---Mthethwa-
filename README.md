@@ -19,16 +19,17 @@
 - [8. Technologies and Tools](#8-technologies-and-tools)
 - [9. Business Questions and SQL Views](#9-business-questions-and-sql-views)
 - [10. End-to-End Project Execution](#10-end-to-end-project-execution)
-- [11. Challenges Encountered and Solutions Implemented](#11-challenges-encountered-and-solutions-implemented)
-  - [SQL Server Management Studio](#111-sql-server-management-studio-ssms)
-  - [SQL Server Integration Services](#112-sql-server-integration-services-ssis)
-- [12. What I Learned From This Project](#12-what-i-learned-from-this-project)
-  - [Dimensional Modelling Is an Iterative Process](#121-dimensional-modelling-is-an-iterative-process)
-  - [Separating Columns Does Not Necessarily Eliminate Duplicate Records](#122-separating-columns-does-not-necessarily-eliminate-duplicate-records)
-  - [Breaking Down ETL Orchestration Makes Pipeline Management Easier](#123-breaking-down-etl-orchestration-makes-pipeline-management-easier)
-  - [Implementing an ETL Logging Framework Is Worth the Effort](#124-implementing-an-etl-logging-framework-is-worth-the-effort)
-- [13. Final Thoughts](#13-final-thoughts)
-- [14. Sources of Information](#14-sources-of-information)
+- [11. Security Measures](#11-security-measures)
+- [12. Challenges Encountered and Solutions Implemented](#12-challenges-encountered-and-solutions-implemented)
+  - [SQL Server Management Studio](#121-sql-server-management-studio-ssms)
+  - [SQL Server Integration Services](#122-sql-server-integration-services-ssis)
+- [13. What I Learned From This Project](#13-what-i-learned-from-this-project)
+  - [Dimensional Modelling Is an Iterative Process](#131-dimensional-modelling-is-an-iterative-process)
+  - [Separating Columns Does Not Necessarily Eliminate Duplicate Records](#132-separating-columns-does-not-necessarily-eliminate-duplicate-records)
+  - [Breaking Down ETL Orchestration Makes Pipeline Management Easier](#133-breaking-down-etl-orchestration-makes-pipeline-management-easier)
+  - [Implementing an ETL Logging Framework Is Worth the Effort](#134-implementing-an-etl-logging-framework-is-worth-the-effort)
+- [14. Final Thoughts](#14-final-thoughts)
+- [15. Sources of Information](#15-sources-of-information)
 
 A complete SQL Server and SSIS data engineering solution that converts a raw Brightlearn sales CSV into staging, clean, and analytical data layers. The repository demonstrates source profiling, data-quality handling, dimensional modelling, stored-procedure-based transformations, SSIS orchestration, ETL logging, data-quality validation, and reusable business analysis.
 
@@ -124,6 +125,10 @@ The main technical objectives are:
 |-- data_issues_report/
 |   |-- brightlearn_report.md
 |   `-- data_issues/
+|-- security_measures/
+|   |-- Security Measures.md
+|   |-- sql_script/
+|   `-- security_screenshots/
 |-- screenshots/
 |   `-- etl_screenshots/
 |       |-- 0.0.staging_layer/
@@ -654,13 +659,21 @@ Raw CSV
   -> validation / views / business queries
 ```
 
-## 11. Challenges Encountered and Solutions Implemented
+## 11. Security Measures
+
+SQL Server security controls limit database access, protect sensitive customer fields, and prevent lower-privilege users from changing or deleting warehouse objects.
+
+[Read the in-depth Security Measures documentation](security_measures/Security%20Measures.md)
+
+---
+
+## 12. Challenges Encountered and Solutions Implemented
 
 Throughout the development of this project, I encountered several technical challenges while working with SQL Server Management Studio (SSMS) and SQL Server Integration Services (SSIS). These challenges required investigation, troubleshooting, and adjustments to the ETL pipeline and data warehouse architecture.
 
 The following tables summarise the main issues encountered and the solutions implemented.
 
-### 11.1 SQL Server Management Studio (SSMS)
+### 12.1 SQL Server Management Studio (SSMS)
 
 | No. | Challenges Encountered | Solutions Implemented |
 |---|---|---|
@@ -668,7 +681,7 @@ The following tables summarise the main issues encountered and the solutions imp
 | 2 | **Data type conversion errors:** The fact table ETL encountered SQL Server error `Msg 245` when converting `VARCHAR` transaction amounts (for example, `398.99`) into numeric values. The issue was caused by incompatible source and destination data types. | Reviewed the source and destination data types and used `TRY_CONVERT()` to handle numeric conversions safely. Ensured that monetary values were loaded into `DECIMAL(10,2)` rather than `INT` to preserve decimal precision. |
 | 3 | **Foreign key and date dimension inconsistencies:** Customer records containing missing or invalid dates created challenges when referencing the date dimension through foreign key relationships. | Introduced a default unknown-date record (`9999-12-31`) in the date dimension, using `99991231` as its surrogate key. Missing or invalid customer dates were mapped to this record to ensure consistent date-key handling and maintain referential integrity between the dimension tables. |
 
-### 11.2 SQL Server Integration Services (SSIS)
+### 12.2 SQL Server Integration Services (SSIS)
 
 | No. | Challenges Encountered | Solutions Implemented |
 |---|---|---|
@@ -679,31 +692,31 @@ The following tables summarise the main issues encountered and the solutions imp
 
 ---
 
-## 12. What I Learned From This Project
+## 13. What I Learned From This Project
 
 This project provided an opportunity to apply theoretical data engineering concepts in a practical environment. More importantly, it challenged some of my initial assumptions and helped me understand that data engineering involves continuous investigation, refinement, and problem-solving.
 
 The following are some of my key takeaways:
 
-### 12.1 Dimensional Modelling Is an Iterative Process
+### 13.1 Dimensional Modelling Is an Iterative Process
 
 Initially, I assumed that once a dimensional model was designed and implemented, it would remain final. However, I learned that dimensional models may need to be refined as data inconsistencies and new requirements are discovered.
 
 This was evident in my project, where I initially designed a Star Schema before refining the model into a Snowflake Schema to accommodate changes in the dimensional structure.
 
-### 12.2 Separating Columns Does Not Necessarily Eliminate Duplicate Records
+### 13.2 Separating Columns Does Not Necessarily Eliminate Duplicate Records
 
 I initially thought that separating certain attributes into their own dimensions would automatically resolve duplication. However, I learned that identifying and eliminating duplicates requires proper data investigation and transformation logic.
 
 I also gained a better understanding of how SQL techniques such as `WHERE` clauses, Common Table Expressions (CTEs), and `UNION` can be used to filter, organise, and combine datasets effectively.
 
-### 12.3 Breaking Down ETL Orchestration Makes Pipeline Management Easier
+### 13.3 Breaking Down ETL Orchestration Makes Pipeline Management Easier
 
 Initially, I was uncertain whether introducing separate sub-master packages for each ETL layer, orchestrated by a single master package, would be practical.
 
 After implementing this architecture, I realised that separating the execution responsibilities makes the ETL pipeline easier to manage, troubleshoot, and maintain. It also provides a more organised approach to handling package dependencies and execution sequences.
 
-### 12.4 Implementing an ETL Logging Framework Is Worth the Effort
+### 13.4 Implementing an ETL Logging Framework Is Worth the Effort
 
 Introducing a dedicated logging database (`etl_log_db`) and implementing package-level execution logging and event handlers initially seemed complicated.
 
@@ -711,7 +724,7 @@ However, working through the implementation helped me understand the importance 
 
 ---
 
-## 13. Final Thoughts
+## 14. Final Thoughts
 
 Overall, this project has significantly expanded my understanding of data engineering and the processes involved in building an ETL pipeline and data warehouse.
 
@@ -723,7 +736,7 @@ I have also realised that practical experience plays an important role in develo
 
 ---
 
-## 14. Sources of Information
+## 15. Sources of Information
 
 The following resources and YouTube tutorials assisted me during the development of this project:
 
@@ -735,5 +748,6 @@ The following resources and YouTube tutorials assisted me during the development
 | 4 | [YouTube Tutorial](https://youtu.be/KeZUSkizD0k) | Variables and Parameters in SSIS |
 | 5 | [YouTube Tutorial](https://youtu.be/cqw1Ce28FUs) | Foreach Loop Container |
 | 6 | [YouTube Tutorial](https://youtu.be/37CbNV-xxAI) | Logging the start and end times of SSIS package executions |
+| 7 | [YouTube Tutorial](https://youtu.be/KRXrxANuHnc) | Dynamic data masking |
 
 These resources provided additional guidance and helped me understand and implement various concepts during the development process.
